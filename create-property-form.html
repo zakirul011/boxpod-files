@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- css-start -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <!-- css-start-end -->
+  </head>
+  <body>
+    <!-- css-start -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper.min.css" />
+    <link rel="stylesheet" href="assets/css/nice-select.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <!-- css-start-end -->
+
+    <!-- offcanvas-menu -->
+    <div class="offcanvas-wrapper">
+      <div class="offcanvas-link">
+        <!-- link-item -->
+        <div class="link-item">
+          <a href="">
+            I’m a tenant
+            <span class="text-dark">Looking for property</span>
+          </a>
+        </div>
+        <!-- link-item-end -->
+        <!-- link-item -->
+        <div class="link-item">
+          <a href="">
+            I’m a landlord
+            <span class="text-dark">Looking to rent or sell</span>
+          </a>
+        </div>
+        <!-- link-item-end -->
+      </div>
+      <div class="offcanvas-menu">
+        <ul>
+          <li><a href="">Properties</a></li>
+          <li><a href="">Brokerage</a></li>
+          <li><a href="">Pricing</a></li>
+          <li><a href="">Agencies</a></li>
+          <li><a href="">News</a></li>
+          <li><a href="">Contact</a></li>
+        </ul>
+        <button type="button" class="btn btn-icon btn-white w-100">
+          Login or Register
+          <span class="bg-primary">
+            <img src="assets/images/icons/long-arrow-right.svg" alt="" />
+          </span>
+        </button>
+      </div>
+    </div>
+    <!-- offcanvas-menu-end -->
+
+    <!-- header-start -->
+    <header class="header bg-dark position-relative">
+      <div class="header-wrapper">
+        <!-- header-left -->
+        <div class="header-left">
+          <!-- header-logo -->
+          <div class="header-logo">
+            <a href="index.html">
+              <img src="assets/images/logo.svg" alt="" />
+            </a>
+          </div>
+          <!-- header-logo-end -->
+
+          <!-- header-info -->
+          <div
+            class="d-md-flex align-items-center gap-4 gap-xl-5 header-infoWrapper d-none"
+          >
+            <a href="" class="header-info">
+              <p class="text-white">I’m a tenant</p>
+              <span class="d-block small text-primary"
+                >Looking for property</span
+              >
+            </a>
+            <a href="" class="header-info">
+              <p class="text-white">I’m a landlord</p>
+              <span class="d-block small text-primary"
+                >Looking to rent or sell</span
+              >
+            </a>
+          </div>
+          <!-- header-info-end -->
+        </div>
+        <!-- header-left-end -->
+
+        <!-- header-right -->
+        <div class="header-right d-flex align-items-center ms-auto">
+          <!-- header-search -->
+          <div class="header-search d-none d-lg-block">
+            <span class="icon"
+              ><img src="assets/images/icons/search-white.svg" alt=""
+            /></span>
+            <input type="search" placeholder="Search locations" />
+            <button class="" type="button">
+              <img src="assets/images/icons/long-arrow-right.svg" alt="" />
+            </button>
+          </div>
+          <!-- header-search-end -->
+
+          <a href="" class="link link-text">List your property</a>
+          <div class="header-menu">
+            <!-- menu=bar -->
+            <div class="menu-bar">
+              <span class="bar">
+                <img
+                  class="bar-icon"
+                  src="assets/images/icons/menu.svg"
+                  alt=""
+                />
+                <img
+                  class="close-icon"
+                  src="assets/images/icons/close-t.svg"
+                  alt=""
+                />
+              </span>
+              <div class="menu-dropdown">
+                <ul>
+                  <li>
+                    <a href="">
+                      <span>Login or Register</span>
+                      <span
+                        ><img
+                          src="assets/images/icons/long-arrow-right.svg"
+                          alt=""
+                      /></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="">
+                      <span>Pricing</span>
+                      <span
+                        ><img
+                          src="assets/images/icons/long-arrow-right.svg"
+                          alt=""
+                      /></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="">
+                      <span>Contact</span>
+                      <span
+                        ><img
+                          src="assets/images/icons/long-arrow-right.svg"
+                          alt=""
+                      /></span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!-- menu=bar-end -->
+
+            <!-- menu-user -->
+            <div class="menu-user">
+              <span class="user">
+                <img src="assets/images/icons/user.svg" alt="" />
+              </span>
+            </div>
+            <!-- menu-user-emd -->
+          </div>
+        </div>
+        <!-- header-right-end -->
+      </div>
+    </header>
+    <!-- header-start-end -->
+
+    <!-- main -->
+    <main>
+      <!-- account-info -->
+      <section class="section sect-form">
+        <div class="container">
+          <div class="row flex-lg-nowrap justify-content-between gx-0">
+            <!-- accinfo-form -->
+            <div class="accinfo-wrapper">
+              <!-- bredcrumb -->
+              <div class="breadcrumb-area d-flex justify-content-between">
+                <ul>
+                  <li><a href="">LOCATION </a></li>
+                  <li class="d-none d-md-block">
+                    <a href=""><strong>DETAILS</strong></a>
+                  </li>
+                  <li class="d-none d-md-block">FEATURES</li>
+                  <li class="d-none d-md-block">MEDIA</li>
+                </ul>
+                <ul class="d-md-none">
+                  <li><a href="">2 of 4</a></li>
+                </ul>
+              </div>
+              <!-- bredcrumb -->
+
+              <!-- mobo-header -->
+              <div class="mobo-header text-center d-none">
+                <h4>You’ve selected...</h4>
+                <div class="text-center">
+                  <h5>
+                    BOXPOD PREMIUM <span>£150.00+ <sup>VAT</sup></span>
+                  </h5>
+                  <p>12-month package / Up to 10 property listings</p>
+                </div>
+              </div>
+              <!-- mobo-header-emd -->
+
+              <!-- accinfo-form -->
+              <div class="accinfo-form mt-lg-0 mt-5">
+                <h2 class="mb-3">Property details</h2>
+                <form action="">
+                  <div class="row">
+                    <div class="col-md-6">
+                      <div class="single-input">
+                        <label class="label-x">Property type*</label>
+                        <select class="form-control">
+                          <option>Office</option>
+                          <option>Home</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="single-input">
+                        <div class="label label-x">Property size*</div>
+                        <input
+                          type="text"
+                          placeholder="SQ.FT"
+                          class="form-control"
+                        />
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="single-input">
+                        <div class="label label-x">Rent (per month)*</div>
+                        <input
+                          type="text"
+                          placeholder="£"
+                          class="form-control"
+                        />
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="single-input">
+                        <div class="label label-x">Tenancy length*</div>
+                        <input
+                          type="text"
+                          placeholder="Enter length of tenancy"
+                          class="form-control"
+                        />
+                      </div>
+                    </div>
+                    <div class="col-md-12 pt-4">
+                      <div class="single-input">
+                        <label class="label-x label-x-t">
+                          <div class="sb">Enter property summary</div>
+                          <div class="mb">
+                            Make your property stand out and encourage users to
+                            click through to your property listing
+                          </div>
+                        </label>
+                        <div class="form-control-outer">
+                          <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#staticBackdrop" class="tool-button">Top tips</a>
+                          <textarea
+                            placeholder="Enter length of tenancy"
+                            class="form-control input-big"
+                          ></textarea>
+                        </div>
+                        <div class="label label-x mt-2 pt-1 mb-0">
+                          <div class="mb">0 / 250 characters used</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-12 pt-4">
+                      <div class="single-input">
+                        <label class="label-x label-x-t">
+                          <div class="sb">Enter full property details</div>
+                          <div class="mb">
+                            Include as much information as possible about your
+                            property that tenants/buyers will be interested in
+                          </div>
+                        </label>
+                        <div class="form-control-outer">
+                          <a href="javascript:void(0)" class="tool-button" data-bs-toggle="modal" data-bs-target="#staticBackdrop">Top tips</a>
+                          <textarea
+                            placeholder="Enter length of tenancy"
+                            class="form-control input-big"
+                          ></textarea>
+                        </div>
+                        <div class="label label-x mt-2 pt-1 mb-0">
+                          <div class="mb">0 / 1000 characters used</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="form-submit mt-4">
+                    <button type="button" class="btn btn-icon btn-dark mw-100">
+                      Continue to payment
+                      <span class="bg-primary">
+                        <img
+                          src="assets/images/icons/long-arrow-right.png"
+                          alt=""
+                        />
+                      </span>
+                    </button>
+                  </div>
+                </form>
+              </div>
+              <!-- accinfo-form -->
+            </div>
+            <!-- accinfo-form-end -->
+
+            <!-- selected-box -->
+            <div class="selBox align-self-start">
+              <div class="selbox-form">
+                <div class="selbox-form__main row g-4">
+                  <div class="col-12">
+                    <div class="single-input">
+                      <label class="label-x">Property visibility</label>
+                      <select class="form-control">
+                        <option>Drafts</option>
+                        <option>Final Project</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="single-input">
+                      <label class="label-x">Property status</label>
+                      <select class="form-control">
+                        <option>Available</option>
+                        <option>Unavailable</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="col-12 pt-1">
+                    <div class="row gx-3 gy-3">
+                      <div class="col-md-6">
+                        <button
+                          type="button"
+                          class="btn btn-secondary mw-100 w-100"
+                        >
+                          Save listing
+                        </button>
+                      </div>
+                      <div class="col-md-6">
+                        <button type="button" class="btn btn-dark mw-100 w-100">
+                          Preview
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- selected-box-end -->
+          </div>
+        </div>
+      </section>
+      <!-- account-info-end -->
+    </main>
+    <!-- main-end -->
+
+    <!-- footer-start -->
+    <footer class="footer">
+      <div class="footer-main bg-dark">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="footer-text">
+                <h2 class="text-primary display-5 mb-0">Get in touch</h2>
+              </div>
+            </div>
+            <div class="col-lg-12">
+              <div class="row">
+                <div class="col-lg-3 col-xl-4">
+                  <div class="footer-info">
+                    <ul>
+                      <li>
+                        <a href="tel:0116 000 2589"
+                          ><strong>0116 000 2589</strong></a
+                        >
+                      </li>
+                      <li>
+                        <a
+                          class="text-decoration-underline"
+                          href="mailto:info@boxpod.com"
+                          >info@boxpod.com</a
+                        >
+                      </li>
+                    </ul>
+                    <div class="social">
+                      <a href=""
+                        ><img src="assets/images/icons/facebook.svg" alt=""
+                      /></a>
+                      <a href=""
+                        ><img src="assets/images/icons/twitter.svg" alt=""
+                      /></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-5 col-xl-4">
+                  <div class="footer-menu">
+                    <ul>
+                      <li><a href="">Tenants</a></li>
+                      <li><a href="">Properties</a></li>
+                      <li><a href="">Register</a></li>
+                      <li><a href="">Landlords</a></li>
+                      <li><a href="">Brokerage</a></li>
+                      <li><a href="">Pricing</a></li>
+                      <li><a href="">Agencies</a></li>
+                      <li><a href="">News</a></li>
+                      <li><a href="">Contact</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-xl-4">
+                  <div class="footer-newsletter ms-lg-auto">
+                    <h5 class="text-primary">Sign up to our newsletter</h5>
+                    <p class="ex-small text-white">
+                      Keep up with the latest news from Boxpod
+                    </p>
+                    <form action="">
+                      <div class="newsletter-input position-relative">
+                        <input type="text" placeholder="Email address" />
+                        <button type="submit" class="btn bg-transparent">
+                          <img
+                            src="assets/images/icons/long-arrow-right-primary.svg"
+                            alt=""
+                          />
+                        </button>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom py-3 py-md-2 bg-secondary">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6">
+              <p class="text-white ex-small mb-1 mb-md-0">
+                &copy; Boxpod 2022. All rights reserved.
+              </p>
+            </div>
+            <div class="col-md-6">
+              <div class="footer-bottom-menu">
+                <ul
+                  class="d-flex align-items-center justify-content-md-end gap-2"
+                >
+                  <li><a href="">Privacy Policy</a></li>
+                  <li><a href="">Terms & Conditions</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer-start-end -->
+
+
+
+    <!-- modal -->
+    <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+        aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="staticBackdropLabel">Modal title</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h6>Lorem ipsum dolor sit.</h6>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur, porro. Totam aperiam perspiciatis sit hic nostrum quod voluptas? Ipsam at cupiditate voluptatem. Placeat sapiente error quo animi vero dignissimos, recusandae beatae. Dolor assumenda totam illo quis, ex laboriosam quibusdam consectetur deleniti? Praesentium laborum vero odit repellat dicta sit voluptatum explicabo!</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident delectus, voluptate mollitia odio maiores magnam reiciendis blanditiis harum officiis possimus eligendi saepe. Unde laudantium earum ipsam ut eius, nisi modi ea accusantium esse ipsum incidunt blanditiis officia qui iste!</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo, sed labore blanditiis impedit eos architecto exercitationem tenetur. Optio reiciendis numquam quos, dignissimos accusamus doloribus magni odit facilis iure quidem perspiciatis repudiandae mollitia dolor nesciunt error deserunt provident? Consequatur enim provident assumenda voluptatem veritatis ipsam numquam eaque non nulla, distinctio quae sunt eius, autem aliquid recusandae ullam praesentium omnis error quas in ut molestiae ratione? Eum id quibusdam in velit sunt quaerat repudiandae, consectetur dignissimos minus beatae numquam harum illo, esse fugiat ducimus officia minima nostrum! Vero recusandae reiciendis, non alias laborum ad, corporis possimus exercitationem consectetur consequuntur molestias, reprehenderit delectus.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Understood</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- modal-end -->
+
+
+
+
+    <!-- mobo-fixed-search -->
+    <div class="mobo-fixedSearch d-lg-none">
+      <!-- header-search -->
+      <div class="header-search">
+        <span class="icon"
+          ><img src="assets/images/icons/search-icon.svg" alt=""
+        /></span>
+        <input type="search" placeholder="Search locations" />
+        <button class="" type="button">
+          <img src="assets/images/icons/long-arrow-right.png" alt="" />
+        </button>
+      </div>
+      <!-- header-search-end -->
+    </div>
+    <!-- mobo-fixed-search-end -->
+
+    <!-- scripts -->
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/scripts.js"></script>
+  </body>
+</html>

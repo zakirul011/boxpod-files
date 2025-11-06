@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- css-start -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <!-- css-start-end -->
+  </head>
+  <body>
+    <!-- css-start -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper.min.css" />
+    <link rel="stylesheet" href="assets/css/nice-select.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <!-- css-start-end -->
+
+    <!-- offcanvas-menu -->
+    <div class="offcanvas-wrapper">
+      <div class="offcanvas-link">
+        <!-- link-item -->
+        <div class="link-item">
+          <a href="">
+            I’m a tenant
+            <span class="text-dark">Looking for property</span>
+          </a>
+        </div>
+        <!-- link-item-end -->
+        <!-- link-item -->
+        <div class="link-item">
+          <a href="">
+            I’m a landlord
+            <span class="text-dark">Looking to rent or sell</span>
+          </a>
+        </div>
+        <!-- link-item-end -->
+      </div>
+      <div class="offcanvas-menu">
+        <ul>
+          <li><a href="">Properties</a></li>
+          <li><a href="">Brokerage</a></li>
+          <li><a href="">Pricing</a></li>
+          <li><a href="">Agencies</a></li>
+          <li><a href="">News</a></li>
+          <li><a href="">Contact</a></li>
+        </ul>
+        <button type="button" class="btn btn-icon btn-white w-100">
+          Login or Register
+          <span class="bg-primary">
+            <img src="assets/images/icons/long-arrow-right.svg" alt="" />
+          </span>
+        </button>
+      </div>
+    </div>
+    <!-- offcanvas-menu-end -->
+
+    <!-- header-start -->
+    <header class="header bg-dark position-relative">
+      <div class="header-wrapper">
+        <!-- header-left -->
+        <div class="header-left">
+          <!-- header-logo -->
+          <div class="header-logo">
+            <a href="index.html">
+              <img src="assets/images/logo.svg" alt="" />
+            </a>
+          </div>
+          <!-- header-logo-end -->
+
+          <!-- header-info -->
+          <div
+            class="d-md-flex align-items-center gap-4 gap-xl-5 header-infoWrapper d-none"
+          >
+            <a href="" class="header-info">
+              <p class="text-white">I’m a tenant</p>
+              <span class="d-block small text-primary"
+                >Looking for property</span
+              >
+            </a>
+            <a href="" class="header-info">
+              <p class="text-white">I’m a landlord</p>
+              <span class="d-block small text-primary"
+                >Looking to rent or sell</span
+              >
+            </a>
+          </div>
+          <!-- header-info-end -->
+        </div>
+        <!-- header-left-end -->
+
+        <!-- header-right -->
+        <div class="header-right d-flex align-items-center ms-auto">
+          <!-- header-search -->
+          <div class="header-search d-none d-lg-block">
+            <span class="icon"
+              ><img src="assets/images/icons/search-white.svg" alt=""
+            /></span>
+            <input type="search" placeholder="Search locations" />
+            <button class="" type="button">
+              <img src="assets/images/icons/long-arrow-right.svg" alt="" />
+            </button>
+          </div>
+          <!-- header-search-end -->
+
+          <a href="" class="link link-text">List your property</a>
+          <div class="header-menu">
+            <!-- menu=bar -->
+            <div class="menu-bar">
+              <span class="bar">
+                <img
+                  class="bar-icon"
+                  src="assets/images/icons/menu.svg"
+                  alt=""
+                />
+                <img
+                  class="close-icon"
+                  src="assets/images/icons/close-t.svg"
+                  alt=""
+                />
+              </span>
+              <div class="menu-dropdown">
+                <ul>
+                  <li>
+                    <a href="">
+                      <span>Login or Register</span>
+                      <span
+                        ><img
+                          src="assets/images/icons/long-arrow-right.svg"
+                          alt=""
+                      /></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="">
+                      <span>Pricing</span>
+                      <span
+                        ><img
+                          src="assets/images/icons/long-arrow-right.svg"
+                          alt=""
+                      /></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="">
+                      <span>Contact</span>
+                      <span
+                        ><img
+                          src="assets/images/icons/long-arrow-right.svg"
+                          alt=""
+                      /></span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!-- menu=bar-end -->
+
+            <!-- menu-user -->
+            <div class="menu-user">
+              <span class="user">
+                <img src="assets/images/icons/user.svg" alt="" />
+              </span>
+            </div>
+            <!-- menu-user-emd -->
+          </div>
+        </div>
+        <!-- header-right-end -->
+      </div>
+    </header>
+    <!-- header-start-end -->
+
+    <!-- main -->
+    <main>
+      <!-- package-section -->
+      <section class="package-section package-section--light">
+        <div class="container">
+          <div class="package-section__inner">
+            <div class="package-section__title">
+              <div class="package-section__title__left">
+                <h4>FIND YOUR TENANTS QUICKLY AND EASILY WITH BOXPOD</h4>
+                <h2>Select your package to get started...</h2>
+                <p>
+                  No hidden costs or catches here either, just great results at
+                  cost-effective pricing!
+                </p>
+              </div>
+              <div class="package-seciton__title__right">
+                <div class="package-switch">
+                  <input
+                    id="package-switch-checkbox"
+                    type="checkbox"
+                    class="switch checkbox-switch"
+                  />
+                  <p class="pac-1">Switch to annual</p>
+                  <p class="pac-2">Switch to monthly</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="package-tab-content">
+              <!-- package-tab-pane -->
+              <div class="package-tab-pane active" id="package-tab-monthly">
+                <div class="packages__row gy-4 row">
+                  <div class="col-lg-4 col-md-6">
+                    <div class="package__card package__card--light">
+                      <div class="package__card__title">
+                        <h4 class="mb-0">BOXPOD LITE</h4>
+                      </div>
+                      <div class="package__card__body">
+                        <div class="price">
+                          <span class="currency">£</span
+                          ><span class="value">10.00</span
+                          ><span class="time">/mth</span>
+                        </div>
+                        <h4>3-month package</h4>
+                        <h4><strong>Single property</strong></h4>
+                        <p class="primary">Great for: Private Landlords</p>
+                      </div>
+                      <a href="#" class="package__card__bottom">
+                        <span class="txt">Select BOXPOD Lite</span>
+                        <div class="icon">
+                          <img
+                            src="assets/images/logn-arrow-right.svg"
+                            alt=""
+                          />
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div
+                      class="package__card package__card--light package__card--highlight"
+                    >
+                      <div class="package__card__title">
+                        <h4 class="mb-0">BOXPOD MEMBER</h4>
+                      </div>
+                      <div class="package__card__body">
+                        <img
+                          src="assets/images/most-popular-badge.png"
+                          alt=""
+                          class="badge"
+                        />
+                        <div class="price">
+                          <span class="currency">£</span
+                          ><span class="value">7.50</span
+                          ><span class="time">/mth</span>
+                        </div>
+                        <h4>12-month package</h4>
+                        <h4><strong>Up to 5 property listings</strong></h4>
+                        <p class="primary">
+                          Great for: Private landlords & local agents
+                        </p>
+                      </div>
+                      <a href="#" class="package__card__bottom">
+                        <span class="txt">Select BOXPOD member</span>
+                        <div class="icon">
+                          <img
+                            src="assets/images/long-arrow-righit-white.svg"
+                            alt=""
+                          />
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="package__card package__card--light">
+                      <div class="package__card__title">
+                        <h4 class="mb-0">BOXPOD PREMIUM</h4>
+                      </div>
+                      <div class="package__card__body">
+                        <div class="price">
+                          <span class="currency">£</span
+                          ><span class="value">12.50</span
+                          ><span class="time">/mth</span>
+                        </div>
+                        <h4>12-month package</h4>
+                        <h4><strong>Up to 10 property listings</strong></h4>
+                        <p class="primary">
+                          Great for: Enterprise, agents & councils
+                        </p>
+                      </div>
+                      <a href="#" class="package__card__bottom">
+                        <span class="txt">Select BOXPOD premium</span>
+                        <div class="icon">
+                          <img
+                            src="assets/images/logn-arrow-right.svg"
+                            alt=""
+                          />
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- package-tab-pane-end -->
+              <!-- package-tab-pane -->
+              <div class="package-tab-pane" id="package-tab-annual">
+                <div class="packages__row row gy-4">
+                  <div class="col-lg-4 col-md-6">
+                    <div class="package__card package__card--light">
+                      <div class="package__card__title">
+                        <h4 class="mb-0">BOXPOD LITE</h4>
+                      </div>
+                      <div class="package__card__body">
+                        <div class="price">
+                          <span class="currency">£</span
+                          ><span class="value">30.00</span
+                          ><span class="time">/mth</span>
+                        </div>
+                        <h4>3-month package</h4>
+                        <h4><strong>Single property</strong></h4>
+                        <p class="primary">Great for: Private Landlords</p>
+                      </div>
+                      <a href="#" class="package__card__bottom">
+                        <span class="txt">Select BOXPOD Lite</span>
+                        <div class="icon">
+                          <img
+                            src="assets/images/logn-arrow-right.svg"
+                            alt=""
+                          />
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div
+                      class="package__card package__card--light package__card--highlight"
+                    >
+                      <div class="package__card__title">
+                        <h4 class="mb-0">BOXPOD MEMBER</h4>
+                      </div>
+                      <div class="package__card__body">
+                        <img
+                          src="assets/images/most-popular-badge.png"
+                          alt=""
+                          class="badge"
+                        />
+                        <div class="price">
+                          <span class="currency">£</span
+                          ><span class="value">90.00</span
+                          ><span class="time">/mth</span>
+                        </div>
+                        <h4>12-month package</h4>
+                        <h4><strong>Up to 5 property listings</strong></h4>
+                        <p class="primary">
+                          Great for: Private landlords & local agents
+                        </p>
+                      </div>
+                      <a href="#" class="package__card__bottom">
+                        <span class="txt">Select BOXPOD member</span>
+                        <div class="icon">
+                          <img
+                            src="assets/images/long-arrow-righit-white.svg"
+                            alt=""
+                          />
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="package__card package__card--light">
+                      <div class="package__card__title">
+                        <h4 class="mb-0">BOXPOD PREMIUM</h4>
+                      </div>
+                      <div class="package__card__body">
+                        <div class="price">
+                          <span class="currency">£</span
+                          ><span class="value">150.50</span
+                          ><span class="time">/mth</span>
+                        </div>
+                        <h4>12-month package</h4>
+                        <h4><strong>Up to 10 property listings</strong></h4>
+                        <p class="primary">
+                          Great for: Enterprise, agents & councils
+                        </p>
+                      </div>
+                      <a href="#" class="package__card__bottom">
+                        <span class="txt">Select BOXPOD premium</span>
+                        <div class="icon">
+                          <img
+                            src="assets/images/logn-arrow-right.svg"
+                            alt=""
+                          />
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- package-tab-pane-end -->
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- package-section-end -->
+
+      <!-- faq-section -->
+      <section class="faq-section">
+        <div class="container">
+          <div class="faq-section__inner">
+            <div class="faq-section__title">
+              <h2 class="h2 mb-0">
+                Frequently <br class="d-sm-none" />
+                asked questions
+              </h2>
+            </div>
+
+            <div class="faqs-wrapper" id="faq-parent">
+              <!-- single-faq -->
+              <div class="single-faq">
+                <a
+                  href="#"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq-1"
+                  class="single-faq__title collapsed"
+                >
+                  <h3 class="mb-0">What are my payment options?</h3>
+                  <div class="ind"></div>
+                </a>
+                <div
+                  class="single-faq__body collapse"
+                  id="faq-1"
+                  data-bs-parent="#faq-parent"
+                >
+                  <div class="single-faq__body__inner">
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Suspendisse venenatis efficitur augue vel cursus.
+                      Pellentesque habitant morbi tristique senectus et netus et
+                      malesuada fames ac turpis egestas. Sed ac commodo ante.
+                      Sed luctus dictum felis, sit amet pretium nibh viverra
+                      sed. Pellentesque vitae mollis quam. Nunc imperdiet orci
+                      sed ex porttitor imperdiet. Mauris sapien ante, porttitor
+                      a sapien a, aliquet rhoncus ligula. Nam efficitur diam eu
+                      nisl consequat fermentum.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- single-faq-end -->
+              <!-- single-faq -->
+              <div class="single-faq">
+                <a
+                  href="#"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq-2"
+                  class="single-faq__title collapsed"
+                >
+                  <h3 class="mb-0">
+                    What do I get with a Boxpod self-administration account?
+                  </h3>
+                  <div class="ind"></div>
+                </a>
+                <div
+                  class="single-faq__body collapse"
+                  id="faq-2"
+                  data-bs-parent="#faq-parent"
+                >
+                  <div class="single-faq__body__inner">
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Suspendisse venenatis efficitur augue vel cursus.
+                      Pellentesque habitant morbi tristique senectus et netus et
+                      malesuada fames ac turpis egestas. Sed ac commodo ante.
+                      Sed luctus dictum felis, sit amet pretium nibh viverra
+                      sed. Pellentesque vitae mollis quam. Nunc imperdiet orci
+                      sed ex porttitor imperdiet. Mauris sapien ante, porttitor
+                      a sapien a, aliquet rhoncus ligula. Nam efficitur diam eu
+                      nisl consequat fermentum.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- single-faq-end -->
+              <!-- single-faq -->
+              <div class="single-faq">
+                <a
+                  href="#"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq-3"
+                  class="single-faq__title collapsed"
+                >
+                  <h3 class="mb-0">
+                    How long does it take to upload a property?
+                  </h3>
+                  <div class="ind"></div>
+                </a>
+                <div
+                  class="single-faq__body collapse"
+                  id="faq-3"
+                  data-bs-parent="#faq-parent"
+                >
+                  <div class="single-faq__body__inner">
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Suspendisse venenatis efficitur augue vel cursus.
+                      Pellentesque habitant morbi tristique senectus et netus et
+                      malesuada fames ac turpis egestas. Sed ac commodo ante.
+                      Sed luctus dictum felis, sit amet pretium nibh viverra
+                      sed. Pellentesque vitae mollis quam. Nunc imperdiet orci
+                      sed ex porttitor imperdiet. Mauris sapien ante, porttitor
+                      a sapien a, aliquet rhoncus ligula. Nam efficitur diam eu
+                      nisl consequat fermentum.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- single-faq-end -->
+              <!-- single-faq -->
+              <div class="single-faq">
+                <a
+                  href="#"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq-4"
+                  class="single-faq__title collapsed"
+                >
+                  <h3 class="mb-0">
+                    What analytics or statistics can I see within the dashboard?
+                  </h3>
+                  <div class="ind"></div>
+                </a>
+                <div
+                  class="single-faq__body collapse"
+                  id="faq-4"
+                  data-bs-parent="#faq-parent"
+                >
+                  <div class="single-faq__body__inner">
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Suspendisse venenatis efficitur augue vel cursus.
+                      Pellentesque habitant morbi tristique senectus et netus et
+                      malesuada fames ac turpis egestas. Sed ac commodo ante.
+                      Sed luctus dictum felis, sit amet pretium nibh viverra
+                      sed. Pellentesque vitae mollis quam. Nunc imperdiet orci
+                      sed ex porttitor imperdiet. Mauris sapien ante, porttitor
+                      a sapien a, aliquet rhoncus ligula. Nam efficitur diam eu
+                      nisl consequat fermentum.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- single-faq-end -->
+              <!-- single-faq -->
+              <div class="single-faq">
+                <a
+                  href="#"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq-5"
+                  class="single-faq__title collapsed"
+                >
+                  <h3 class="mb-0">Are there any hidden costs?</h3>
+                  <div class="ind"></div>
+                </a>
+                <div
+                  class="single-faq__body collapse"
+                  id="faq-5"
+                  data-bs-parent="#faq-parent"
+                >
+                  <div class="single-faq__body__inner">
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Suspendisse venenatis efficitur augue vel cursus.
+                      Pellentesque habitant morbi tristique senectus et netus et
+                      malesuada fames ac turpis egestas. Sed ac commodo ante.
+                      Sed luctus dictum felis, sit amet pretium nibh viverra
+                      sed. Pellentesque vitae mollis quam. Nunc imperdiet orci
+                      sed ex porttitor imperdiet. Mauris sapien ante, porttitor
+                      a sapien a, aliquet rhoncus ligula. Nam efficitur diam eu
+                      nisl consequat fermentum.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- single-faq-end -->
+              <!-- single-faq -->
+              <div class="single-faq">
+                <a
+                  href="#"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq-6"
+                  class="single-faq__title collapsed"
+                >
+                  <h3 class="mb-0">Why should I use Boxpod over Rightmove?</h3>
+                  <div class="ind"></div>
+                </a>
+                <div
+                  class="single-faq__body collapse"
+                  id="faq-6"
+                  data-bs-parent="#faq-parent"
+                >
+                  <div class="single-faq__body__inner">
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Suspendisse venenatis efficitur augue vel cursus.
+                      Pellentesque habitant morbi tristique senectus et netus et
+                      malesuada fames ac turpis egestas. Sed ac commodo ante.
+                      Sed luctus dictum felis, sit amet pretium nibh viverra
+                      sed. Pellentesque vitae mollis quam. Nunc imperdiet orci
+                      sed ex porttitor imperdiet. Mauris sapien ante, porttitor
+                      a sapien a, aliquet rhoncus ligula. Nam efficitur diam eu
+                      nisl consequat fermentum.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- single-faq-end -->
+            </div>
+
+            <div class="faq-section__bottom">
+              <p class="mb-0">
+                Have a questions which we haven’t answered?
+                <a href="#">Get in touch with us today.</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- faq-section-end -->
+
+      <!-- why-try -->
+      <section class="why-try why-try--dark">
+        <div class="why-try__row row">
+          <div class="why-try__content col-lg-8">
+            <div class="why-try__content__inner">
+              <div class="why-try__content__left">
+                <h2>Why not try before you buy?</h2>
+                <p class="mb-0">
+                  Have a go at uploading your first property. If you like it,
+                  simply select your package and get it live in just one-click.
+                  Simple.
+                </p>
+              </div>
+              <div class="why-try__content__right">
+                <button
+                  type="button"
+                  class="btn btn-icon btn-white small bottom-button"
+                >
+                  List your property
+                  <span class="bg-primary"
+                    ><img src="assets/images/icons/long-arrow-right.png" alt=""
+                  /></span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="why-try__image col-lg-4 order-lg-1 order-first">
+            <img src="assets/images/why-try-image.png" alt="" class="img" />
+          </div>
+        </div>
+      </section>
+      <!-- why-try-end -->
+
+      <!-- lkf-section -->
+      <div class="lkf-section">
+        <div class="lkf__row row">
+          <div class="lkf__image col-lg-6">
+            <img src="assets/images/lkf-image.png" alt="" />
+          </div>
+          <div class="lkf__content col-lg-6">
+            <h2>Looking for a bespoke package to suit your needs?</h2>
+            <span class="ln-w"></span>
+            <p>
+              If your property listing needs don't fit any of our packages or
+              you want more information on our brokerage department then please
+              get in touch with our team today.
+            </p>
+            <a href="#" class="text-button">
+              <span class="txt">Get in touch with us </span>
+              <img
+                src="assets/images/logn-arrow-right.svg"
+                alt=""
+                class="arr"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- lkf-section-end -->
+
+      <!-- news-advice-start -->
+      <section class="section news">
+        <div class="container-max">
+          <div class="row gx-0 align-items-stretch">
+            <div class="col-lg-6">
+              <div class="news-thumbs">
+                <div class="news-thumbs-content bg-primary bottom-0 top-auto">
+                  <h2>Commercial property insights report 2023</h2>
+                  <button type="button" class="btn btn-icon btn-dark small">
+                    Read article
+                    <span class="bg-white"
+                      ><img
+                        src="assets/images/icons/long-arrow-right.png"
+                        alt=""
+                    /></span>
+                  </button>
+                </div>
+                <img
+                  class="news-thumbs-img"
+                  src="assets/images/tenants-news.png"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="news-wrapper tenant-news-wrap h-100 bg-dark">
+                <h4>HELPING BUSINESSES SINCE 2007</h4>
+                <h2>
+                  <i>
+                    “Boxpod made the process of searching, finding and securing
+                    our property, simple and efficient.”
+                  </i>
+                </h2>
+                <p>
+                  “We use Boxpod broking and have had continued success each and
+                  every time. I’d have no hesitation in recommending them!”
+                </p>
+                <h4 class="mb-0">James Stewart, Burgate Investments Ltd</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- news-advice-start-end -->
+
+      <!-- cta-start -->
+      <section class="section cta">
+        <div class="container">
+          <div class="row align-items-end">
+            <div class="col-lg-6">
+              <div class="cta-content">
+                <h2 class="fs-1 text-dark">
+                  Get your property seen by <br />
+                  tenants searching for their <br />
+                  perfect space today.
+                </h2>
+                <a href="" class="cta-link"
+                  >Try before you buy
+                  <span
+                    ><img
+                      src="assets/images/icons/long-arrow-right.png"
+                      alt="" /></span
+                ></a>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="cta-text">
+                <p>
+                  Used by Nationally renowned agencies & councils every day.
+                </p>
+                <p>Trusted by thousands of tenants each week.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- cta-start-end -->
+    </main>
+    <!-- main-end -->
+
+    <!-- footer-start -->
+    <footer class="footer">
+      <div class="footer-main bg-dark">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="footer-text">
+                <h2 class="text-primary display-5 mb-0">Get in touch</h2>
+              </div>
+            </div>
+            <div class="col-lg-12">
+              <div class="row">
+                <div class="col-lg-3 col-xl-4">
+                  <div class="footer-info">
+                    <ul>
+                      <li>
+                        <a href="tel:0116 000 2589"
+                          ><strong>0116 000 2589</strong></a
+                        >
+                      </li>
+                      <li>
+                        <a
+                          class="text-decoration-underline"
+                          href="mailto:info@boxpod.com"
+                          >info@boxpod.com</a
+                        >
+                      </li>
+                    </ul>
+                    <div class="social">
+                      <a href=""
+                        ><img src="assets/images/icons/facebook.svg" alt=""
+                      /></a>
+                      <a href=""
+                        ><img src="assets/images/icons/twitter.svg" alt=""
+                      /></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-5 col-xl-4">
+                  <div class="footer-menu">
+                    <ul>
+                      <li><a href="">Tenants</a></li>
+                      <li><a href="">Properties</a></li>
+                      <li><a href="">Register</a></li>
+                      <li><a href="">Landlords</a></li>
+                      <li><a href="">Brokerage</a></li>
+                      <li><a href="">Pricing</a></li>
+                      <li><a href="">Agencies</a></li>
+                      <li><a href="">News</a></li>
+                      <li><a href="">Contact</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-xl-4">
+                  <div class="footer-newsletter ms-lg-auto">
+                    <h5 class="text-primary">Sign up to our newsletter</h5>
+                    <p class="ex-small text-white">
+                      Keep up with the latest news from Boxpod
+                    </p>
+                    <form action="">
+                      <div class="newsletter-input position-relative">
+                        <input type="text" placeholder="Email address" />
+                        <button type="submit" class="btn bg-transparent">
+                          <img
+                            src="assets/images/icons/long-arrow-right-primary.svg"
+                            alt=""
+                          />
+                        </button>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom py-3 py-md-2 bg-secondary">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6">
+              <p class="text-white ex-small mb-1 mb-md-0">
+                &copy; Boxpod 2022. All rights reserved.
+              </p>
+            </div>
+            <div class="col-md-6">
+              <div class="footer-bottom-menu">
+                <ul
+                  class="d-flex align-items-center justify-content-md-end gap-2"
+                >
+                  <li><a href="">Privacy Policy</a></li>
+                  <li><a href="">Terms & Conditions</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer-start-end -->
+
+    <!-- mobo-fixed-search -->
+    <div class="mobo-fixedSearch d-lg-none">
+      <!-- header-search -->
+      <div class="header-search">
+        <span class="icon"
+          ><img src="assets/images/icons/search-icon.svg" alt=""
+        /></span>
+        <input type="search" placeholder="Search locations" />
+        <button class="" type="button">
+          <img src="assets/images/icons/long-arrow-right.png" alt="" />
+        </button>
+      </div>
+      <!-- header-search-end -->
+    </div>
+    <!-- mobo-fixed-search-end -->
+
+    <!-- scripts -->
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/scripts.js"></script>
+  </body>
+</html>

@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- css-start -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <!-- css-start-end -->
+  </head>
+  <body>
+    <!-- css-start -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper.min.css" />
+    <link rel="stylesheet" href="assets/css/nice-select.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <!-- css-start-end -->
+
+    <!-- offcanvas-menu -->
+    <div class="offcanvas-wrapper">
+      <div class="offcanvas-link">
+        <!-- link-item -->
+        <div class="link-item">
+          <a href="">
+            I’m a tenant
+            <span class="text-dark">Looking for property</span>
+          </a>
+        </div>
+        <!-- link-item-end -->
+        <!-- link-item -->
+        <div class="link-item">
+          <a href="">
+            I’m a landlord
+            <span class="text-dark">Looking to rent or sell</span>
+          </a>
+        </div>
+        <!-- link-item-end -->
+      </div>
+      <div class="offcanvas-menu">
+        <ul>
+          <li><a href="">Properties</a></li>
+          <li><a href="">Brokerage</a></li>
+          <li><a href="">Pricing</a></li>
+          <li><a href="">Agencies</a></li>
+          <li><a href="">News</a></li>
+          <li><a href="">Contact</a></li>
+        </ul>
+        <button type="button" class="btn btn-icon btn-white w-100">
+          Login or Register
+          <span class="bg-primary">
+            <img src="assets/images/icons/long-arrow-right.svg" alt="" />
+          </span>
+        </button>
+      </div>
+    </div>
+    <!-- offcanvas-menu-end -->
+
+    <!-- header-start -->
+    <header class="header bg-dark position-relative">
+      <div class="header-wrapper">
+        <!-- header-left -->
+        <div class="header-left">
+          <!-- header-logo -->
+          <div class="header-logo">
+            <a href="index.html">
+              <img src="assets/images/logo.svg" alt="" />
+            </a>
+          </div>
+          <!-- header-logo-end -->
+
+          <!-- header-info -->
+          <div
+            class="d-md-flex align-items-center gap-4 gap-xl-5 header-infoWrapper d-none"
+          >
+            <a href="" class="header-info">
+              <p class="text-white">I’m a tenant</p>
+              <span class="d-block small text-primary"
+                >Looking for property</span
+              >
+            </a>
+            <a href="" class="header-info">
+              <p class="text-white">I’m a landlord</p>
+              <span class="d-block small text-primary"
+                >Looking to rent or sell</span
+              >
+            </a>
+          </div>
+          <!-- header-info-end -->
+        </div>
+        <!-- header-left-end -->
+
+        <!-- header-right -->
+        <div class="header-right d-flex align-items-center ms-auto">
+          <!-- header-search -->
+          <div class="header-search d-none d-lg-block">
+            <span class="icon"
+              ><img src="assets/images/icons/search-white.svg" alt=""
+            /></span>
+            <input type="search" placeholder="Search locations" />
+            <button class="" type="button">
+              <img src="assets/images/icons/long-arrow-right.svg" alt="" />
+            </button>
+          </div>
+          <!-- header-search-end -->
+
+          <a href="" class="link link-text">List your property</a>
+          <div class="header-menu">
+            <!-- menu=bar -->
+            <div class="menu-bar">
+              <span class="bar">
+                <img
+                  class="bar-icon"
+                  src="assets/images/icons/menu.svg"
+                  alt=""
+                />
+                <img
+                  class="close-icon"
+                  src="assets/images/icons/close-t.svg"
+                  alt=""
+                />
+              </span>
+              <div class="menu-dropdown">
+                <ul>
+                  <li>
+                    <a href="">
+                      <span>Login or Register</span>
+                      <span
+                        ><img
+                          src="assets/images/icons/long-arrow-right.svg"
+                          alt=""
+                      /></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="">
+                      <span>Pricing</span>
+                      <span
+                        ><img
+                          src="assets/images/icons/long-arrow-right.svg"
+                          alt=""
+                      /></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="">
+                      <span>Contact</span>
+                      <span
+                        ><img
+                          src="assets/images/icons/long-arrow-right.svg"
+                          alt=""
+                      /></span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!-- menu=bar-end -->
+
+            <!-- menu-user -->
+            <div class="menu-user">
+              <span class="user">
+                <img src="assets/images/icons/user.svg" alt="" />
+              </span>
+            </div>
+            <!-- menu-user-emd -->
+          </div>
+        </div>
+        <!-- header-right-end -->
+      </div>
+    </header>
+    <!-- header-start-end -->
+
+    <!-- main -->
+    <main>
+      <!-- preview-section -->
+      <section class="preview-section pb-0">
+        <div class="container container--x">
+          <div class="preview-section__inner">
+            <!-- plp-preview -->
+            <div class="plp-preview plp-preview--big position-relative">
+              <div class="plp-preview-main positoin-relative">
+                <!-- <button type="button" class="btn-wishlist">
+                  <svg
+                    width="28"
+                    height="27"
+                    viewBox="0 0 28 27"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                      fill="#1C1C1C"
+                    />
+                  </svg>
+                </button> -->
+                <span class="img-itemCount">
+                  <img src="assets/images/icons/camera.svg" alt="" />
+                  1/16
+                </span>
+
+                <div class="plp-preview-mainImg">
+                  <!-- <img src="assets/images/letest-item.png" alt="" /> -->
+                </div>
+              </div>
+              <div class="plp-preview-nav">
+                <div class="plp-preview-navItem">
+                  <!-- <img src="assets/images/letest-item.png" alt="" /> -->
+                </div>
+                <div class="plp-preview-navItem">
+                  <!-- <img src="assets/images/letest-item.png" alt="" /> -->
+                </div>
+                <div class="plp-preview-navItem">
+                  <!-- <img src="assets/images/letest-item.png" alt="" /> -->
+                </div>
+              </div>
+            </div>
+            <!-- plp-preview-end -->
+          </div>
+        </div>
+      </section>
+      <!-- preview-section-end -->
+
+      <!-- property-section -->
+      <section class="property-section">
+        <div class="container container--x">
+          <div class="property-section__inner">
+            <div class="property-section__row">
+              <div class="property__section__left">
+                <div class="property__in-title">
+                  <div class="type">PROPERTY TYPE</div>
+                  <h2>Property name, town, city</h2>
+                  <h5>PROPERTY ID: 55888</h5>
+                </div>
+
+                <div class="property__sts">
+                  <div class="property__sts__single">
+                    <div class="property__sts__single__image"></div>
+                    <div class="property__sts__single__tc">
+                      <h4>PROPERTY TYPE</h4>
+                      <h3>Office</h3>
+                    </div>
+                  </div>
+                  <div class="property__sts__single">
+                    <div class="property__sts__single__image"></div>
+                    <div class="property__sts__single__tc">
+                      <h4>STATUS</h4>
+                      <h3>Available</h3>
+                    </div>
+                  </div>
+                  <div class="property__sts__single">
+                    <div class="property__sts__single__image"></div>
+                    <div class="property__sts__single__tc">
+                      <h4>SIZE</h4>
+                      <h3>450 sq.ft</h3>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="property__key-features">
+                  <div class="property__key-features__title">
+                    <h3>Key Features</h3>
+                  </div>
+                  <div class="property__key-features__main">
+                    <div class="row pr-list pr-list--white-bull gy-xl-4 gy-3">
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Key feature to go here (snackable content)
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Key feature to go here (snackable content)
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Key feature to go here (snackable content)
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Key feature to go here (snackable content)
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Key feature to go here (snackable content)
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Key feature to go here (snackable content)
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Key feature to go here (snackable content)
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Key feature to go here (snackable content)
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="property__details">
+                  <h3>Property Details</h3>
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    Aenean a dui interdum nisi iaculis fringilla at et ex. Donec
+                    fringilla velit in nulla tempor pellentesque. Nunc egestas,
+                    tellus pretium cursus bibendum, leo urna interdum nunc, ac
+                    interdum enim tortor nec quam. Nunc imperdiet mollis
+                    malesuada. Nulla nisl orci, facilisis id venenatis id,
+                    pulvinar quis erat. Cras eu elit finibus, tincidunt lectus
+                    nec, cursus elit. Cras odio urna, tristique posuere viverra
+                    nec, bibendum consequat diam. Fusce pulvinar massa et tellus
+                    volutpat tincidunt. Praesent ullamcorper, tellus et tempor
+                    accumsan, odio enim malesuada nibh, varius convallis mi
+                    purus quis lectus. Ut lacinia dapibus elit, id rutrum turpis
+                    dictum sed. Fusce in mauris mattis, vulputate velit sed,
+                    vulputate ipsum. Proin finibus sodales tellus. In varius, ex
+                    non sodales pretium, tortor augue maximus tortor, non
+                    ultrices mauris justo quis leo. Donec tempor libero a enim
+                    pharetra pharetra. Sed faucibus hendrerit metus ut luctus.
+                  </p>
+                </div>
+
+                <div class="property__location">
+                  <div class="property__location__map">
+                    <div class="buttons">
+                      <a
+                        href="#"
+                        class="button default-button default-button--white"
+                        >Open map</a
+                      >
+                      <a href="#" class="button default-button">Street View</a>
+                    </div>
+                  </div>
+                  <div class="property__location__transport">
+                    <h4>TRANSPORT</h4>
+                    <div class="row pr-list gy-3">
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Train station location - 0.2 miles
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Train station location - 0.2 miles
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Train station location - 0.2 miles
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Train station location - 0.2 miles
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Train station location - 0.2 miles
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Train station location - 0.2 miles
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Train station location - 0.2 miles
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="pr-list-item">
+                          Train station location - 0.2 miles
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="property__agent">
+                  <div class="property__agent__title">
+                    <h3>About the Agent</h3>
+                  </div>
+                  <div class="property__agent__about">
+                    <div class="property__agent__about__image"></div>
+                    <div class="property__agetn__about__tc">
+                      <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Aenean a dui interdum nisi iaculis fringilla at et ex.
+                        Donec fringilla velit in nulla tempor pellentesque. Nunc
+                        egestas, tellus pretium cursus bibendum, leo urna
+                        interdum nunc, ac interdum enim tortor nec quam. Nunc
+                        imperdietmollis malesuada. Nulla nisl orci, facilisis id
+                        venenatis id, pulvinar quis erat. Cras eu elit finibus,
+                        tincidunt lectus nec, cursus elit. Cras odio urna,
+                        tristique posuere viverra nec, bibendum consequat diam.
+                        Fusce pulvinar massa et tellus volutpat tincidunt.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="property__notes__outer">
+                  <div class="sign-up__prompt">
+                    <h4>
+                      <span class="fw-500">Sign up</span> to unlock features to
+                      help you find your perfect property.
+                    </h4>
+                    <a href="#" class="sq-button default-button create-button"
+                      >Create an Account</a
+                    >
+                    <a href="#" class="bt-link">Already a member? Login</a>
+                  </div>
+                  <div class="propterty__notes property__notes--dis">
+                    <div class="property__notes__title">
+                      <h3 class="mb-0">Property notes</h3>
+                      <a href="#" class="sq-button default-button"
+                        >Save property</a
+                      >
+                    </div>
+                    <div class="property__notes__main"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="property__section__right">
+                <div class="property__sur">
+                  <div class="property__sur__mt">
+                    <div class="property__sur__t">
+                      <a href="#" class="fav-button">
+                        <img src="assets/images/heart-white.svg" alt="" />
+                      </a>
+                      <h4>Property name</h4>
+                      <h3>£1,000 / month</h3>
+                      <h6>Street address, town, city, postcode</h6>
+                      <h5>Office - 450 sq.ft - Available now</h5>
+                    </div>
+                    <div class="property__sur__a">
+                      <div class="property__sur__a__image"></div>
+                      <div class="property__sur__a__tc">
+                        <h4>Agency Name</h4>
+                        <p>Agency office address town, city, postcode</p>
+                      </div>
+                    </div>
+                  </div>
+                  <a href="#" class="property__sur__bt"> Request detils </a>
+                </div>
+
+                <div class="sign-up__prompt">
+                  <h4>
+                    <span class="fw-500">Sign up</span> to unlock features to
+                    help you find your perfect property.
+                  </h4>
+                  <a href="#" class="sq-button default-button create-button"
+                    >Create an Account</a
+                  >
+                  <a href="#" class="bt-link">Already a member? Login</a>
+                </div>
+
+                <a href="#" class="share__property">
+                  <img src="assets/images/out.svg" alt="external" class="i" />
+                  <span class="txt">Share Property</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- property-section-end -->
+
+      <!-- similar-section -->
+      <section class="similar-section">
+        <div class="container container--x">
+          <div class="similar-section__title">
+            <h2>Similar to this property</h2>
+          </div>
+        </div>
+        <div class="container-max">
+          <div class="latestItems swiper mb-lg-5 mb-4">
+            <div class="swiper-wrapper">
+              <!-- single-item -->
+              <div class="latestItem swiper-slide">
+                <div class="latestItem-img">
+                  <button type="button" class="btn-wishlist">
+                    <svg
+                      width="28"
+                      height="27"
+                      viewBox="0 0 28 27"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                        fill="#1C1C1C"
+                      />
+                    </svg>
+                  </button>
+                  <img src="assets/images/letest-item.png" alt="" />
+                </div>
+                <div class="latestItem-content">
+                  <div
+                    class="meta d-flex align-items-center justify-content-between mb-3"
+                  >
+                    <span class="badge badge-primary">To Let</span>
+                    <a href=""
+                      ><img src="assets/images/logo-placeholder.png" alt=""
+                    /></a>
+                  </div>
+                  <h5>£1,750 / month</h5>
+                  <p class="mb-0 small">
+                    Property address, town, city, PST C03E
+                  </p>
+                </div>
+                <div class="latestItem-bottom bg-dark">
+                  <p class="ex-small text-white mb-0">
+                    PROPERTY TYPE - 450 sq.ft
+                  </p>
+                </div>
+              </div>
+              <!-- single-item-end -->
+              <!-- single-item -->
+              <div class="latestItem swiper-slide">
+                <div class="latestItem-img">
+                  <button type="button" class="btn-wishlist">
+                    <svg
+                      width="28"
+                      height="27"
+                      viewBox="0 0 28 27"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                        fill="#1C1C1C"
+                      />
+                    </svg>
+                  </button>
+                  <img src="assets/images/letest-item.png" alt="" />
+                </div>
+                <div class="latestItem-content">
+                  <div
+                    class="meta d-flex align-items-center justify-content-between mb-3"
+                  >
+                    <span class="badge badge-primary">To Let</span>
+                    <a href=""
+                      ><img src="assets/images/logo-placeholder.png" alt=""
+                    /></a>
+                  </div>
+                  <h5>£1,750 / month</h5>
+                  <p class="mb-0 small">
+                    Property address, town, city, PST C03E
+                  </p>
+                </div>
+                <div class="latestItem-bottom bg-dark">
+                  <p class="ex-small text-white mb-0">
+                    PROPERTY TYPE - 450 sq.ft
+                  </p>
+                </div>
+              </div>
+              <!-- single-item-end -->
+              <!-- single-item -->
+              <div class="latestItem swiper-slide">
+                <div class="latestItem-img">
+                  <button type="button" class="btn-wishlist">
+                    <svg
+                      width="28"
+                      height="27"
+                      viewBox="0 0 28 27"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                        fill="#1C1C1C"
+                      />
+                    </svg>
+                  </button>
+                  <img src="assets/images/letest-item.png" alt="" />
+                </div>
+                <div class="latestItem-content">
+                  <div
+                    class="meta d-flex align-items-center justify-content-between mb-3"
+                  >
+                    <span class="badge badge-primary">To Let</span>
+                    <a href=""
+                      ><img src="assets/images/logo-placeholder.png" alt=""
+                    /></a>
+                  </div>
+                  <h5>£1,750 / month</h5>
+                  <p class="mb-0 small">
+                    Property address, town, city, PST C03E
+                  </p>
+                </div>
+                <div class="latestItem-bottom bg-dark">
+                  <p class="ex-small text-white mb-0">
+                    PROPERTY TYPE - 450 sq.ft
+                  </p>
+                </div>
+              </div>
+              <!-- single-item-end -->
+              <!-- single-item -->
+              <div class="latestItem swiper-slide">
+                <div class="latestItem-img">
+                  <button type="button" class="btn-wishlist">
+                    <svg
+                      width="28"
+                      height="27"
+                      viewBox="0 0 28 27"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                        fill="#1C1C1C"
+                      />
+                    </svg>
+                  </button>
+                  <img src="assets/images/letest-item.png" alt="" />
+                </div>
+                <div class="latestItem-content">
+                  <div
+                    class="meta d-flex align-items-center justify-content-between mb-3"
+                  >
+                    <span class="badge badge-primary">To Let</span>
+                    <a href=""
+                      ><img src="assets/images/logo-placeholder.png" alt=""
+                    /></a>
+                  </div>
+                  <h5>£1,750 / month</h5>
+                  <p class="mb-0 small">
+                    Property address, town, city, PST C03E
+                  </p>
+                </div>
+                <div class="latestItem-bottom bg-dark">
+                  <p class="ex-small text-white mb-0">
+                    PROPERTY TYPE - 450 sq.ft
+                  </p>
+                </div>
+              </div>
+              <!-- single-item-end -->
+              <!-- single-item -->
+              <div class="latestItem swiper-slide">
+                <div class="latestItem-img">
+                  <button type="button" class="btn-wishlist">
+                    <svg
+                      width="28"
+                      height="27"
+                      viewBox="0 0 28 27"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                        fill="#1C1C1C"
+                      />
+                    </svg>
+                  </button>
+                  <img src="assets/images/letest-item.png" alt="" />
+                </div>
+                <div class="latestItem-content">
+                  <div
+                    class="meta d-flex align-items-center justify-content-between mb-3"
+                  >
+                    <span class="badge badge-primary">To Let</span>
+                    <a href=""
+                      ><img src="assets/images/logo-placeholder.png" alt=""
+                    /></a>
+                  </div>
+                  <h5>£1,750 / month</h5>
+                  <p class="mb-0 small">
+                    Property address, town, city, PST C03E
+                  </p>
+                </div>
+                <div class="latestItem-bottom bg-dark">
+                  <p class="ex-small text-white mb-0">
+                    PROPERTY TYPE - 450 sq.ft
+                  </p>
+                </div>
+              </div>
+              <!-- single-item-end -->
+              <!-- single-item -->
+              <div class="latestItem swiper-slide">
+                <div class="latestItem-img">
+                  <button type="button" class="btn-wishlist">
+                    <svg
+                      width="28"
+                      height="27"
+                      viewBox="0 0 28 27"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                        fill="#1C1C1C"
+                      />
+                    </svg>
+                  </button>
+                  <img src="assets/images/letest-item.png" alt="" />
+                </div>
+                <div class="latestItem-content">
+                  <div
+                    class="meta d-flex align-items-center justify-content-between mb-3"
+                  >
+                    <span class="badge badge-primary">To Let</span>
+                    <a href=""
+                      ><img src="assets/images/logo-placeholder.png" alt=""
+                    /></a>
+                  </div>
+                  <h5>£1,750 / month</h5>
+                  <p class="mb-0 small">
+                    Property address, town, city, PST C03E
+                  </p>
+                </div>
+                <div class="latestItem-bottom bg-dark">
+                  <p class="ex-small text-white mb-0">
+                    PROPERTY TYPE - 450 sq.ft
+                  </p>
+                </div>
+              </div>
+              <!-- single-item-end -->
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- similar-section-end -->
+    </main>
+    <!-- main-end -->
+
+    <!-- footer-start -->
+    <footer class="footer">
+      <div class="footer-main bg-dark">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="footer-text">
+                <h2 class="text-primary display-5 mb-0">Get in touch</h2>
+              </div>
+            </div>
+            <div class="col-lg-12">
+              <div class="row">
+                <div class="col-lg-3 col-xl-4">
+                  <div class="footer-info">
+                    <ul>
+                      <li>
+                        <a href="tel:0116 000 2589"
+                          ><strong>0116 000 2589</strong></a
+                        >
+                      </li>
+                      <li>
+                        <a
+                          class="text-decoration-underline"
+                          href="mailto:info@boxpod.com"
+                          >info@boxpod.com</a
+                        >
+                      </li>
+                    </ul>
+                    <div class="social">
+                      <a href=""
+                        ><img src="assets/images/icons/facebook.svg" alt=""
+                      /></a>
+                      <a href=""
+                        ><img src="assets/images/icons/twitter.svg" alt=""
+                      /></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-5 col-xl-4">
+                  <div class="footer-menu">
+                    <ul>
+                      <li><a href="">Tenants</a></li>
+                      <li><a href="">Properties</a></li>
+                      <li><a href="">Register</a></li>
+                      <li><a href="">Landlords</a></li>
+                      <li><a href="">Brokerage</a></li>
+                      <li><a href="">Pricing</a></li>
+                      <li><a href="">Agencies</a></li>
+                      <li><a href="">News</a></li>
+                      <li><a href="">Contact</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-xl-4">
+                  <div class="footer-newsletter ms-lg-auto">
+                    <h5 class="text-primary">Sign up to our newsletter</h5>
+                    <p class="ex-small text-white">
+                      Keep up with the latest news from Boxpod
+                    </p>
+                    <form action="">
+                      <div class="newsletter-input position-relative">
+                        <input type="text" placeholder="Email address" />
+                        <button type="submit" class="btn bg-transparent">
+                          <img
+                            src="assets/images/icons/long-arrow-right-primary.svg"
+                            alt=""
+                          />
+                        </button>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom py-3 py-md-2 bg-secondary">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6">
+              <p class="text-white ex-small mb-1 mb-md-0">
+                &copy; Boxpod 2022. All rights reserved.
+              </p>
+            </div>
+            <div class="col-md-6">
+              <div class="footer-bottom-menu">
+                <ul
+                  class="d-flex align-items-center justify-content-md-end gap-2"
+                >
+                  <li><a href="">Privacy Policy</a></li>
+                  <li><a href="">Terms & Conditions</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer-start-end -->
+
+    <!-- mobo-fixed-search -->
+    <div class="mobo-fixedSearch d-lg-none">
+      <!-- header-search -->
+      <div class="header-search">
+        <span class="icon"
+          ><img src="assets/images/icons/search-icon.svg" alt=""
+        /></span>
+        <input type="search" placeholder="Search locations" />
+        <button class="" type="button">
+          <img src="assets/images/icons/long-arrow-right.png" alt="" />
+        </button>
+      </div>
+      <!-- header-search-end -->
+    </div>
+    <!-- mobo-fixed-search-end -->
+
+    <!-- scripts -->
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/scripts.js"></script>
+  </body>
+</html>

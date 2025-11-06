@@ -1,0 +1,1603 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- css-start -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper.min.css" />
+    <link rel="stylesheet" href="assets/css/slick.css" />
+    <link rel="stylesheet" href="assets/css/nice-select.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <!-- css-start-end -->
+  </head>
+  <body>
+    <!-- offcanvas-menu -->
+    <div class="offcanvas-wrapper">
+      <div class="offcanvas-link">
+        <!-- link-item -->
+        <div class="link-item">
+          <a href="">
+            I’m a tenant
+            <span class="text-dark">Looking for property</span>
+          </a>
+        </div>
+        <!-- link-item-end -->
+        <!-- link-item -->
+        <div class="link-item">
+          <a href="">
+            I’m a landlord
+            <span class="text-dark">Looking to rent or sell</span>
+          </a>
+        </div>
+        <!-- link-item-end -->
+      </div>
+      <div class="offcanvas-menu">
+        <ul>
+          <li><a href="">Properties</a></li>
+          <li><a href="">Brokerage</a></li>
+          <li><a href="">Pricing</a></li>
+          <li><a href="">Agencies</a></li>
+          <li><a href="">News</a></li>
+          <li><a href="">Contact</a></li>
+        </ul>
+        <button type="button" class="btn btn-icon btn-white w-100">
+          Login or Register
+          <span class="bg-primary">
+            <img src="assets/images/icons/long-arrow-right.svg" alt="" />
+          </span>
+        </button>
+      </div>
+    </div>
+    <!-- offcanvas-menu-end -->
+
+    <!-- header-start -->
+    <header class="header bg-dark position-relative">
+      <div class="header-wrapper">
+        <!-- header-left -->
+        <div class="header-left">
+          <!-- header-logo -->
+          <div class="header-logo">
+            <a href="index.html">
+              <img src="assets/images/logo.svg" alt="" />
+            </a>
+          </div>
+          <!-- header-logo-end -->
+
+          <!-- header-info -->
+          <div
+            class="d-md-flex align-items-center gap-4 gap-xl-5 header-infoWrapper d-none"
+          >
+            <a href="" class="header-info">
+              <p class="text-white">I’m a tenant</p>
+              <span class="d-block small text-primary"
+                >Looking for property</span
+              >
+            </a>
+            <a href="" class="header-info">
+              <p class="text-white">I’m a landlord</p>
+              <span class="d-block small text-primary"
+                >Looking to rent or sell</span
+              >
+            </a>
+          </div>
+          <!-- header-info-end -->
+        </div>
+        <!-- header-left-end -->
+
+        <!-- header-right -->
+        <div class="header-right d-flex align-items-center ms-auto">
+          <!-- header-search -->
+          <div class="header-search d-none d-lg-block">
+            <span class="icon"
+              ><img src="assets/images/icons/search-white.svg" alt=""
+            /></span>
+            <input type="search" placeholder="Search locations" />
+            <button class="" type="button">
+              <img src="assets/images/icons/long-arrow-right.svg" alt="" />
+            </button>
+          </div>
+          <!-- header-search-end -->
+
+          <a href="" class="link link-text">List your property</a>
+          <div class="header-menu">
+            <!-- menu=bar -->
+            <div class="menu-bar">
+              <span class="bar">
+                <img
+                  class="bar-icon"
+                  src="assets/images/icons/menu.svg"
+                  alt=""
+                />
+                <img
+                  class="close-icon"
+                  src="assets/images/icons/close-t.svg"
+                  alt=""
+                />
+              </span>
+              <div class="menu-dropdown">
+                <ul>
+                  <li>
+                    <a href="">
+                      <span>Login or Register</span>
+                      <span
+                        ><img
+                          src="assets/images/icons/long-arrow-right.svg"
+                          alt=""
+                      /></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="">
+                      <span>Pricing</span>
+                      <span
+                        ><img
+                          src="assets/images/icons/long-arrow-right.svg"
+                          alt=""
+                      /></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="">
+                      <span>Contact</span>
+                      <span
+                        ><img
+                          src="assets/images/icons/long-arrow-right.svg"
+                          alt=""
+                      /></span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!-- menu=bar-end -->
+
+            <!-- menu-user -->
+            <div class="menu-user">
+              <span class="user">
+                <img src="assets/images/icons/user.svg" alt="" />
+              </span>
+            </div>
+            <!-- menu-user-emd -->
+          </div>
+        </div>
+        <!-- header-right-end -->
+      </div>
+    </header>
+    <!-- header-start-end -->
+
+    <!-- main -->
+    <main>
+      <!-- plp-filter -->
+      <div class="section filter">
+        <div class="container-max">
+          <div class="d-flex align-items-center flex-wrap flex-lg-nowrap">
+            <!-- filter-search -->
+            <div class="filter-search mb-3 mb-lg-0">
+              <div class="search-box">
+                <button type="button" class="btn btn-search">
+                  <img src="assets/images/icons/search-icon.svg" alt="" />
+                </button>
+                <input type="search" placeholder="" value="Nottingham" />
+                <button type="button" class="btn btn-cross">
+                  <img src="assets/images/icons/close.png" alt="" />
+                </button>
+              </div>
+              <div class="site-select">
+                <select class="wide clearfix">
+                  <option data-display="+ 0 miles">+ 0 miles</option>
+                  <option value="1">+ 0 miles</option>
+                  <option value="2">+ 0 miles</option>
+                </select>
+              </div>
+            </div>
+            <!-- filter-search-end -->
+
+            <!-- filter-collapse-btn -->
+            <button
+              class="navbar-toggler filter-toggler d-lg-none"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              Show search filters
+            </button>
+            <!-- filter-collapse-btn-end -->
+
+            <!-- filter-items -->
+            <div class="collapse" id="navbarSupportedContent">
+              <div class="filter-items">
+                <div class="row">
+                  <div class="col-6 col-md-3 mb-4 mb-md-0">
+                    <div class="filter-item">
+                      <p class="ex-small">AGREEMENT</p>
+                      <div class="site-select clearfix">
+                        <select class="clearfix wide">
+                          <option data-display="Rent">Rent</option>
+                          <option value="1">Some option</option>
+                          <option value="2">Another option</option>
+                          <option value="4">Potato</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-6 col-md-3 mb-4 mb-md-0">
+                    <div class="filter-item">
+                      <p class="ex-small">MIN PRICE</p>
+                      <div class="site-select">
+                        <select class="clearfix wide">
+                          <option data-display="£0,000/mth">£0,000/mth</option>
+                          <option value="1">£2,000/mth</option>
+                          <option value="2">£2,000/mth</option>
+                          <option value="4">£2,000/mth</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <div class="filter-item">
+                      <p class="ex-small">MAX PRICE</p>
+                      <div class="site-select">
+                        <select class="clearfix wide">
+                          <option data-display="£2,000/mth">£2,000/mth</option>
+                          <option value="1">£2,000/mth</option>
+                          <option value="2">£2,000/mth</option>
+                          <option value="4">£2,000/mth</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <div class="filter-item">
+                      <p class="ex-small">PROPERTY TYPE</p>
+                      <div class="site-select">
+                        <select class="clearfix wide">
+                          <option data-display="Office">Office</option>
+                          <option value="1">PROPERTY TYPE</option>
+                          <option value="2">Another option</option>
+                          <option value="4">Potato</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- filter-items-end -->
+
+            <!-- filter-sort -->
+            <div class="filter-sort ms-auto d-none d-lg-block">
+              <div class="filter-item">
+                <p class="ex-small">AGREEMENT</p>
+                <div class="site-select">
+                  <select class="clearfix wide">
+                    <option data-display="Select">Rent</option>
+                    <option value="1">Some option</option>
+                    <option value="2">Another option</option>
+                    <option value="4">Potato</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <!-- filter-sort-end -->
+          </div>
+        </div>
+      </div>
+      <!-- plp-filter-end -->
+
+      <!-- product-items -->
+      <section class="section plp">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-9">
+              <div class="plp-wrapper">
+                <!-- plp-header -->
+                <div class="plp-header">
+                  <div class="plp-header-info d-lg-flex d-none">
+                    <a href=""
+                      ><span
+                        ><img src="assets/images/icons/search.svg" alt=""
+                      /></span>
+                      Save search</a
+                    >
+                    <a href=""
+                      ><span
+                        ><img src="assets/images/icons/clock.svg" alt=""
+                      /></span>
+                      Create alerts</a
+                    >
+                  </div>
+                  <h2>
+                    <strong>123</strong> properties for rent <br />
+                    found in
+                    <span class="text-decoration-underline">Nottingham</span>
+                  </h2>
+                  <div class="d-flex align-items-center gap-2 d-none d-lg-flex">
+                    <a href="" class="news-tag news-tag-fill"
+                      >Nottingham (0 miles)</a
+                    >
+                    <a href="" class="news-tag news-tag-fill">For rent</a>
+                    <a href="" class="news-tag news-tag-fill">Office</a>
+                    <a href="" class="news-tag news-tag-fill"
+                      >Max Price: £2,000/month</a
+                    >
+                  </div>
+                </div>
+                <!-- plp-header-end -->
+
+                <div class="plp-tab-content tab-content">
+                  <!-- plp-tab-pane tab-pane -->
+                  <div
+                    class="plp-tab-pane tab-pane fade show active"
+                    id="plp-tc-list"
+                  >
+                    <!-- plp-items -->
+                    <div class="plp-items">
+                      <!-- plp-mobo-header -->
+                      <div
+                        class="plp-moboHeader d-flex d-lg-none align-items-center"
+                      >
+                        <!-- filter-sort -->
+                        <div class="filter-sort">
+                          <div class="filter-item">
+                            <p class="ex-small">SORT BY</p>
+                            <div class="site-select">
+                              <select class="clearfix wide">
+                                <option data-display="Lowest Price">
+                                  Lowest Price
+                                </option>
+                                <option value="1">Heighst Price</option>
+                              </select>
+                            </div>
+                          </div>
+                        </div>
+                        <!-- filter-sort-end -->
+
+                        <!-- plp-btns -->
+                        <div class="plp-btns ms-auto mb-0">
+                          <div
+                            class="btn-group"
+                            role="group"
+                            aria-label="Basic example"
+                          >
+                            <button type="button" class="btn btn-dark active">
+                              <span>
+                                <svg
+                                  width="21"
+                                  height="14"
+                                  viewBox="0 0 21 14"
+                                  fill="none"
+                                  xmlns="http://www.w3.org/2000/svg"
+                                >
+                                  <rect
+                                    x="0.773438"
+                                    y="0.793335"
+                                    width="19.7627"
+                                    height="1.85049"
+                                    rx="0.925246"
+                                    fill="#1C1C1C"
+                                  />
+                                  <rect
+                                    x="0.773438"
+                                    y="6.34485"
+                                    width="19.7627"
+                                    height="1.85049"
+                                    rx="0.925246"
+                                    fill="#1C1C1C"
+                                  />
+                                  <rect
+                                    x="0.773438"
+                                    y="11.8962"
+                                    width="19.7627"
+                                    height="1.85049"
+                                    rx="0.925246"
+                                    fill="#1C1C1C"
+                                  />
+                                </svg>
+                              </span>
+                            </button>
+
+                            <button type="button" class="btn btn-outline-dark">
+                              <span>
+                                <svg
+                                  width="18"
+                                  height="18"
+                                  viewBox="0 0 18 18"
+                                  fill="none"
+                                  xmlns="http://www.w3.org/2000/svg"
+                                >
+                                  <path
+                                    d="M5.90695 15.5795L10.857 17.3143L5.90695 15.5795ZM5.90695 15.5795L1.60455 17.2449L5.90695 15.5795ZM10.8929 17.2209L10.8901 17.2199L5.94002 15.4851L5.90523 15.4729L5.87085 15.4862L1.56845 17.1516L1.56741 17.1521C1.29032 17.2629 1.04162 17.2319 0.807999 17.0598L0.807876 17.0597C0.571257 16.886 0.455469 16.6578 0.455469 16.3659V3.41248C0.455469 3.23278 0.506939 3.07673 0.609338 2.94056L0.609492 2.94036C0.711941 2.80339 0.853111 2.69868 1.03718 2.62754L5.33628 1.1714C5.52838 1.11241 5.71982 1.07925 5.91079 1.0716C6.09677 1.06476 6.28375 1.09698 6.47246 1.16956L6.47244 1.16961L6.47528 1.1706L11.4254 2.90544L11.4601 2.91763L11.4945 2.90432L15.7969 1.23888L15.798 1.23847C16.0751 1.12761 16.3238 1.15836 16.5574 1.32977C16.7941 1.50411 16.9099 1.73275 16.9099 2.02461V14.9781C16.9099 15.1578 16.8584 15.3138 16.756 15.45L16.7559 15.4502C16.6534 15.5871 16.5123 15.6919 16.3282 15.763L12.0291 17.2191C11.837 17.2781 11.6456 17.3109 11.4547 17.318L11.4544 17.318C11.2685 17.3254 11.0816 17.2935 10.8929 17.221L10.8929 17.2209ZM10.5001 15.35L10.6332 15.3966V15.2556V4.43025V4.3593L10.5662 4.33586L6.86523 3.04052L6.73219 2.99395V3.1349V13.9603V14.0312L6.79916 14.0547L10.5001 15.35ZM12.2837 15.2556V15.3944L12.4153 15.3505L15.191 14.4253L15.2594 14.4025V14.3304V3.36621V3.22078L15.1236 3.27284L12.3479 4.33687L12.2837 4.36148V4.43025V15.2556ZM2.10596 15.0243V15.1697L2.24176 15.1177L5.01749 14.0537L5.0817 14.029V13.9603V3.1349V2.99616L4.95008 3.04003L2.17434 3.96528L2.10596 3.98807V4.06015V15.0243Z"
+                                    fill="black"
+                                    stroke="#FAFAFA"
+                                    stroke-width="0.2"
+                                  />
+                                </svg>
+                              </span>
+                            </button>
+                          </div>
+                        </div>
+                        <!-- plp-btns-end -->
+                      </div>
+                      <!-- plp-mobo-header-end -->
+
+                      <!-- single-plp-item -->
+                      <div class="plp-item mb-lg-5 mb-4">
+                        <!-- plp-preview -->
+                        <div class="plp-preview position-relative">
+                          <button type="button" class="btn-wishlist">
+                            <svg
+                              width="28"
+                              height="27"
+                              viewBox="0 0 28 27"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                                fill="#1C1C1C"
+                              />
+                            </svg>
+                          </button>
+                          <div class="plp-preview-main">
+                            <span class="img-itemCount">
+                              <img
+                                src="assets/images/icons/camera.svg"
+                                alt=""
+                              />
+                              1/16
+                            </span>
+
+                            <div
+                              class="plp-main-img-slider plp-main-img-slider-active-1"
+                            >
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="plp-preview-nav plp-preview-nav-slider-active-1"
+                          >
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                          </div>
+                        </div>
+                        <!-- plp-preview-end -->
+                        <!-- plp-content -->
+                        <div class="plp-contentWwrapper">
+                          <div class="plp-content">
+                            <div
+                              class="meta d-flex align-items-center justify-content-between mb-4"
+                            >
+                              <span class="badge badge-primary">To Let</span>
+                              <a href=""
+                                ><img
+                                  src="assets/images/logo-placeholder.png"
+                                  alt=""
+                              /></a>
+                            </div>
+                            <h4>
+                              Property name <br />
+                              address line, town, city
+                            </h4>
+                            <div class="d-flex align-items-center gap-2 mb-3">
+                              <a href="" class="news-tag news-tag-fill"
+                                >OFFICE</a
+                              >
+                              <a href="" class="news-tag news-tag-fill"
+                                >450 SQ.FT</a
+                              >
+                              <a href="" class="news-tag news-tag-fill"
+                                >AVAILABLE</a
+                              >
+                            </div>
+                            <p class="ex-small mb-2">
+                              Lorem ipsum dolor sit amet, consectetur adipiscing
+                              elit. Aenean a dui interdum nisi iaculis fringilla
+                              at et ex. Donec fringilla velit in nulla tempor
+                              pellentesque. Lorem ipsum dolor sit amet,
+                              consectetur adipiscing elit...
+                            </p>
+                            <p class="ex-small mb-0">
+                              <span class="text-primary">Added on:</span> Day
+                              10th Month
+                            </p>
+                          </div>
+                          <div class="plp-contentBottom">
+                            <p>£1,750 pcm</p>
+                            <a href="">
+                              <img
+                                src="assets/images/icons/long-arrow-right.svg "
+                                alt=""
+                              />
+                            </a>
+                          </div>
+                        </div>
+                        <!-- plp-content-end -->
+                      </div>
+                      <!-- single-plp-item-end -->
+
+                      <!-- single-plp-item -->
+                      <div class="plp-item mb-lg-5 mb-4">
+                        <!-- plp-preview -->
+                        <div class="plp-preview position-relative">
+                          <button type="button" class="btn-wishlist">
+                            <svg
+                              width="28"
+                              height="27"
+                              viewBox="0 0 28 27"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                                fill="#1C1C1C"
+                              />
+                            </svg>
+                          </button>
+                          <div class="plp-preview-main">
+                            <span class="img-itemCount">
+                              <img
+                                src="assets/images/icons/camera.svg"
+                                alt=""
+                              />
+                              1/16
+                            </span>
+
+                            <div
+                              class="plp-main-img-slider plp-main-img-slider-active-2"
+                            >
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="plp-preview-nav plp-preview-nav-slider-active-2"
+                          >
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                          </div>
+                        </div>
+                        <!-- plp-preview-end -->
+                        <!-- plp-content -->
+                        <div class="plp-contentWwrapper">
+                          <div class="plp-content">
+                            <div
+                              class="meta d-flex align-items-center justify-content-between mb-4"
+                            >
+                              <span class="badge badge-primary">To Let</span>
+                              <a href=""
+                                ><img
+                                  src="assets/images/logo-placeholder.png"
+                                  alt=""
+                              /></a>
+                            </div>
+                            <h4>
+                              Property name <br />
+                              address line, town, city
+                            </h4>
+                            <div class="d-flex align-items-center gap-2 mb-3">
+                              <a href="" class="news-tag news-tag-fill"
+                                >OFFICE</a
+                              >
+                              <a href="" class="news-tag news-tag-fill"
+                                >450 SQ.FT</a
+                              >
+                              <a href="" class="news-tag news-tag-fill"
+                                >AVAILABLE</a
+                              >
+                            </div>
+                            <p class="ex-small mb-2">
+                              Lorem ipsum dolor sit amet, consectetur adipiscing
+                              elit. Aenean a dui interdum nisi iaculis fringilla
+                              at et ex. Donec fringilla velit in nulla tempor
+                              pellentesque. Lorem ipsum dolor sit amet,
+                              consectetur adipiscing elit...
+                            </p>
+                            <p class="ex-small mb-0">
+                              <span class="text-primary">Added on:</span> Day
+                              10th Month
+                            </p>
+                          </div>
+                          <div class="plp-contentBottom">
+                            <p>£1,750 pcm</p>
+                            <a href="">
+                              <img
+                                src="assets/images/icons/long-arrow-right.svg "
+                                alt=""
+                              />
+                            </a>
+                          </div>
+                        </div>
+                        <!-- plp-content-end -->
+                      </div>
+                      <!-- single-plp-item-end -->
+
+                      <!-- single-plp-item -->
+                      <div class="plp-item mb-lg-5 mb-4">
+                        <!-- plp-preview -->
+                        <div class="plp-preview position-relative">
+                          <button type="button" class="btn-wishlist">
+                            <svg
+                              width="28"
+                              height="27"
+                              viewBox="0 0 28 27"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                                fill="#1C1C1C"
+                              />
+                            </svg>
+                          </button>
+                          <div class="plp-preview-main">
+                            <span class="img-itemCount">
+                              <img
+                                src="assets/images/icons/camera.svg"
+                                alt=""
+                              />
+                              1/16
+                            </span>
+
+                            <div
+                              class="plp-main-img-slider plp-main-img-slider-active-3"
+                            >
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="plp-preview-nav plp-preview-nav-slider-active-3"
+                          >
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                          </div>
+                        </div>
+                        <!-- plp-preview-end -->
+                        <!-- plp-content -->
+                        <div class="plp-contentWwrapper">
+                          <div class="plp-content">
+                            <div
+                              class="meta d-flex align-items-center justify-content-between mb-4"
+                            >
+                              <span class="badge badge-primary">To Let</span>
+                              <a href=""
+                                ><img
+                                  src="assets/images/logo-placeholder.png"
+                                  alt=""
+                              /></a>
+                            </div>
+                            <h4>
+                              Property name <br />
+                              address line, town, city
+                            </h4>
+                            <div class="d-flex align-items-center gap-2 mb-3">
+                              <a href="" class="news-tag news-tag-fill"
+                                >OFFICE</a
+                              >
+                              <a href="" class="news-tag news-tag-fill"
+                                >450 SQ.FT</a
+                              >
+                              <a href="" class="news-tag news-tag-fill"
+                                >AVAILABLE</a
+                              >
+                            </div>
+                            <p class="ex-small mb-2">
+                              Lorem ipsum dolor sit amet, consectetur adipiscing
+                              elit. Aenean a dui interdum nisi iaculis fringilla
+                              at et ex. Donec fringilla velit in nulla tempor
+                              pellentesque. Lorem ipsum dolor sit amet,
+                              consectetur adipiscing elit...
+                            </p>
+                            <p class="ex-small mb-0">
+                              <span class="text-primary">Added on:</span> Day
+                              10th Month
+                            </p>
+                          </div>
+                          <div class="plp-contentBottom">
+                            <p>£1,750 pcm</p>
+                            <a href="">
+                              <img
+                                src="assets/images/icons/long-arrow-right.svg "
+                                alt=""
+                              />
+                            </a>
+                          </div>
+                        </div>
+                        <!-- plp-content-end -->
+                      </div>
+                      <!-- single-plp-item-end -->
+
+                      <!-- single-plp-item -->
+                      <div class="plp-item mb-lg-5 mb-4">
+                        <!-- plp-preview -->
+                        <div class="plp-preview position-relative">
+                          <button type="button" class="btn-wishlist">
+                            <svg
+                              width="28"
+                              height="27"
+                              viewBox="0 0 28 27"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                                fill="#1C1C1C"
+                              />
+                            </svg>
+                          </button>
+                          <div class="plp-preview-main">
+                            <span class="img-itemCount">
+                              <img
+                                src="assets/images/icons/camera.svg"
+                                alt=""
+                              />
+                              1/16
+                            </span>
+
+                            <div
+                              class="plp-main-img-slider plp-main-img-slider-active-4"
+                            >
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="plp-preview-nav plp-preview-nav-slider-active-4"
+                          >
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                          </div>
+                        </div>
+                        <!-- plp-preview-end -->
+                        <!-- plp-content -->
+                        <div class="plp-contentWwrapper">
+                          <div class="plp-content">
+                            <div
+                              class="meta d-flex align-items-center justify-content-between mb-4"
+                            >
+                              <span class="badge badge-primary">To Let</span>
+                              <a href=""
+                                ><img
+                                  src="assets/images/logo-placeholder.png"
+                                  alt=""
+                              /></a>
+                            </div>
+                            <h4>
+                              Property name <br />
+                              address line, town, city
+                            </h4>
+                            <div class="d-flex align-items-center gap-2 mb-3">
+                              <a href="" class="news-tag news-tag-fill"
+                                >OFFICE</a
+                              >
+                              <a href="" class="news-tag news-tag-fill"
+                                >450 SQ.FT</a
+                              >
+                              <a href="" class="news-tag news-tag-fill"
+                                >AVAILABLE</a
+                              >
+                            </div>
+                            <p class="ex-small mb-2">
+                              Lorem ipsum dolor sit amet, consectetur adipiscing
+                              elit. Aenean a dui interdum nisi iaculis fringilla
+                              at et ex. Donec fringilla velit in nulla tempor
+                              pellentesque. Lorem ipsum dolor sit amet,
+                              consectetur adipiscing elit...
+                            </p>
+                            <p class="ex-small mb-0">
+                              <span class="text-primary">Added on:</span> Day
+                              10th Month
+                            </p>
+                          </div>
+                          <div class="plp-contentBottom">
+                            <p>£1,750 pcm</p>
+                            <a href="">
+                              <img
+                                src="assets/images/icons/long-arrow-right.svg "
+                                alt=""
+                              />
+                            </a>
+                          </div>
+                        </div>
+                        <!-- plp-content-end -->
+                      </div>
+                      <!-- single-plp-item-end -->
+
+                      <!-- single-plp-item -->
+                      <div class="plp-item mb-lg-5 mb-4">
+                        <!-- plp-preview -->
+                        <div class="plp-preview position-relative">
+                          <button type="button" class="btn-wishlist">
+                            <svg
+                              width="28"
+                              height="27"
+                              viewBox="0 0 28 27"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                                fill="#1C1C1C"
+                              />
+                            </svg>
+                          </button>
+                          <div class="plp-preview-main">
+                            <span class="img-itemCount">
+                              <img
+                                src="assets/images/icons/camera.svg"
+                                alt=""
+                              />
+                              1/16
+                            </span>
+
+                            <div
+                              class="plp-main-img-slider plp-main-img-slider-active-5"
+                            >
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div class="plp-preview-mainImg">
+                                <img
+                                  src="assets/images/letest-item.png"
+                                  alt=""
+                                />
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="plp-preview-nav plp-preview-nav-slider-active-5"
+                          >
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                            <div class="plp-preview-navItem">
+                              <img src="assets/images/letest-item.png" alt="" />
+                            </div>
+                          </div>
+                        </div>
+                        <!-- plp-preview-end -->
+                        <!-- plp-content -->
+                        <div class="plp-contentWwrapper">
+                          <div class="plp-content">
+                            <div
+                              class="meta d-flex align-items-center justify-content-between mb-4"
+                            >
+                              <span class="badge badge-primary">To Let</span>
+                              <a href=""
+                                ><img
+                                  src="assets/images/logo-placeholder.png"
+                                  alt=""
+                              /></a>
+                            </div>
+                            <h4>
+                              Property name <br />
+                              address line, town, city
+                            </h4>
+                            <div class="d-flex align-items-center gap-2 mb-3">
+                              <a href="" class="news-tag news-tag-fill"
+                                >OFFICE</a
+                              >
+                              <a href="" class="news-tag news-tag-fill"
+                                >450 SQ.FT</a
+                              >
+                              <a href="" class="news-tag news-tag-fill"
+                                >AVAILABLE</a
+                              >
+                            </div>
+                            <p class="ex-small mb-2">
+                              Lorem ipsum dolor sit amet, consectetur adipiscing
+                              elit. Aenean a dui interdum nisi iaculis fringilla
+                              at et ex. Donec fringilla velit in nulla tempor
+                              pellentesque. Lorem ipsum dolor sit amet,
+                              consectetur adipiscing elit...
+                            </p>
+                            <p class="ex-small mb-0">
+                              <span class="text-primary">Added on:</span> Day
+                              10th Month
+                            </p>
+                          </div>
+                          <div class="plp-contentBottom">
+                            <p>£1,750 pcm</p>
+                            <a href="">
+                              <img
+                                src="assets/images/icons/long-arrow-right.svg "
+                                alt=""
+                              />
+                            </a>
+                          </div>
+                        </div>
+                        <!-- plp-content-end -->
+                      </div>
+                      <!-- single-plp-item-end -->
+                    </div>
+                    <!-- plp-items-en -->
+                  </div>
+                  <!-- plp-tab-pane tab-pane-end -->
+                  <!-- plp-tab-pane tab-pane -->
+                  <div class="plp-tab-pane tab-pane fade" id="plp-tc-grid">
+                    <div class="plp-items-grid mb-lg-5 mb-4">
+                      <!-- single-item -->
+                      <div class="latestItem">
+                        <div class="latestItem-img">
+                          <button type="button" class="btn-wishlist">
+                            <svg
+                              width="28"
+                              height="27"
+                              viewBox="0 0 28 27"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                                fill="#1C1C1C"
+                              />
+                            </svg>
+                          </button>
+                          <img src="assets/images/letest-item.png" alt="" />
+                        </div>
+                        <div class="latestItem-content">
+                          <div
+                            class="meta d-flex align-items-center justify-content-between mb-3"
+                          >
+                            <span class="badge badge-primary">To Let</span>
+                            <a href=""
+                              ><img
+                                src="assets/images/logo-placeholder.png"
+                                alt=""
+                            /></a>
+                          </div>
+                          <h5>£1,750 / month</h5>
+                          <p class="mb-0 small">
+                            Property address, town, city, PST C03E
+                          </p>
+                        </div>
+                        <div class="latestItem-bottom bg-dark">
+                          <p class="ex-small text-white mb-0">
+                            PROPERTY TYPE - 450 sq.ft
+                          </p>
+                        </div>
+                      </div>
+                      <!-- single-item-end -->
+                      <!-- single-item -->
+                      <div class="latestItem">
+                        <div class="latestItem-img">
+                          <button type="button" class="btn-wishlist">
+                            <svg
+                              width="28"
+                              height="27"
+                              viewBox="0 0 28 27"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                                fill="#1C1C1C"
+                              />
+                            </svg>
+                          </button>
+                          <img src="assets/images/letest-item.png" alt="" />
+                        </div>
+                        <div class="latestItem-content">
+                          <div
+                            class="meta d-flex align-items-center justify-content-between mb-3"
+                          >
+                            <span class="badge badge-primary">To Let</span>
+                            <a href=""
+                              ><img
+                                src="assets/images/logo-placeholder.png"
+                                alt=""
+                            /></a>
+                          </div>
+                          <h5>£1,750 / month</h5>
+                          <p class="mb-0 small">
+                            Property address, town, city, PST C03E
+                          </p>
+                        </div>
+                        <div class="latestItem-bottom bg-dark">
+                          <p class="ex-small text-white mb-0">
+                            PROPERTY TYPE - 450 sq.ft
+                          </p>
+                        </div>
+                      </div>
+                      <!-- single-item-end -->
+                      <!-- single-item -->
+                      <div class="latestItem">
+                        <div class="latestItem-img">
+                          <button type="button" class="btn-wishlist">
+                            <svg
+                              width="28"
+                              height="27"
+                              viewBox="0 0 28 27"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                                fill="#1C1C1C"
+                              />
+                            </svg>
+                          </button>
+                          <img src="assets/images/letest-item.png" alt="" />
+                        </div>
+                        <div class="latestItem-content">
+                          <div
+                            class="meta d-flex align-items-center justify-content-between mb-3"
+                          >
+                            <span class="badge badge-primary">To Let</span>
+                            <a href=""
+                              ><img
+                                src="assets/images/logo-placeholder.png"
+                                alt=""
+                            /></a>
+                          </div>
+                          <h5>£1,750 / month</h5>
+                          <p class="mb-0 small">
+                            Property address, town, city, PST C03E
+                          </p>
+                        </div>
+                        <div class="latestItem-bottom bg-dark">
+                          <p class="ex-small text-white mb-0">
+                            PROPERTY TYPE - 450 sq.ft
+                          </p>
+                        </div>
+                      </div>
+                      <!-- single-item-end -->
+                      <!-- single-item -->
+                      <div class="latestItem">
+                        <div class="latestItem-img">
+                          <button type="button" class="btn-wishlist">
+                            <svg
+                              width="28"
+                              height="27"
+                              viewBox="0 0 28 27"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M14.2375 21.0372L14.125 21.1456L14.0013 21.0372C8.6575 16.3681 5.125 13.2806 5.125 10.1497C5.125 7.98307 6.8125 6.35807 9.0625 6.35807C10.795 6.35807 12.4825 7.44141 13.0787 8.91474H15.1713C15.7675 7.44141 17.455 6.35807 19.1875 6.35807C21.4375 6.35807 23.125 7.98307 23.125 10.1497C23.125 13.2806 19.5925 16.3681 14.2375 21.0372ZM19.1875 4.19141C17.23 4.19141 15.3512 5.06891 14.125 6.44474C12.8988 5.06891 11.02 4.19141 9.0625 4.19141C5.5975 4.19141 2.875 6.80224 2.875 10.1497C2.875 14.2339 6.7 17.5814 12.4938 22.6406L14.125 24.0706L15.7562 22.6406C21.55 17.5814 25.375 14.2339 25.375 10.1497C25.375 6.80224 22.6525 4.19141 19.1875 4.19141Z"
+                                fill="#1C1C1C"
+                              />
+                            </svg>
+                          </button>
+                          <img src="assets/images/letest-item.png" alt="" />
+                        </div>
+                        <div class="latestItem-content">
+                          <div
+                            class="meta d-flex align-items-center justify-content-between mb-3"
+                          >
+                            <span class="badge badge-primary">To Let</span>
+                            <a href=""
+                              ><img
+                                src="assets/images/logo-placeholder.png"
+                                alt=""
+                            /></a>
+                          </div>
+                          <h5>£1,750 / month</h5>
+                          <p class="mb-0 small">
+                            Property address, town, city, PST C03E
+                          </p>
+                        </div>
+                        <div class="latestItem-bottom bg-dark">
+                          <p class="ex-small text-white mb-0">
+                            PROPERTY TYPE - 450 sq.ft
+                          </p>
+                        </div>
+                      </div>
+                      <!-- single-item-end -->
+                    </div>
+                  </div>
+                  <!-- plp-tab-pane tab-pane-end -->
+                </div>
+
+                <!-- plp-bottom -->
+                <div class="plp-bottom">
+                  <div class="plp-pagination">
+                    <nav aria-label="Page navigation example">
+                      <ul class="pagination">
+                        <li class="page-item">
+                          <a class="page-link" href="#" aria-label="Previous">
+                            <span aria-hidden="true"
+                              ><img
+                                src="assets/images/icons/arrow-left.svg"
+                                alt=""
+                            /></span>
+                          </a>
+                        </li>
+                        <li class="page-item">
+                          <a class="page-link" href="#">1</a>
+                        </li>
+                        <li class="page-item">
+                          <a class="page-link active" href="#">2</a>
+                        </li>
+                        <li class="page-item">
+                          <a class="page-link bg-transparent text-dark" href="#"
+                            >...</a
+                          >
+                        </li>
+                        <li class="page-item">
+                          <a class="page-link" href="#">20</a>
+                        </li>
+                        <li class="page-item">
+                          <a class="page-link" href="#">21</a>
+                        </li>
+                        <li class="page-item">
+                          <a class="page-link" href="#" aria-label="Next">
+                            <span aria-hidden="true"
+                              ><img
+                                src="assets/images/icons/arrow-right.svg"
+                                alt=""
+                            /></span>
+                          </a>
+                        </li>
+                      </ul>
+                    </nav>
+                  </div>
+
+                  <p>
+                    Displaying <strong>10</strong> of
+                    <strong>123</strong> properties
+                  </p>
+                </div>
+                <!-- plp-bottom-end -->
+              </div>
+            </div>
+            <div class="col-lg-3 d-lg-block d-none">
+              <aside class="sidebar">
+                <!-- plp-btns -->
+                <div class="plp-btns">
+                  <div
+                    class="btn-group nav"
+                    role="group"
+                    aria-label="Basic example"
+                  >
+                    <button
+                      type="button"
+                      class="btn active"
+                      data-bs-toggle="tab"
+                      data-bs-target="#plp-tc-list"
+                    >
+                      <span>
+                        <svg
+                          width="21"
+                          height="14"
+                          viewBox="0 0 21 14"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <rect
+                            x="0.773438"
+                            y="0.793335"
+                            width="19.7627"
+                            height="1.85049"
+                            rx="0.925246"
+                            fill="#1C1C1C"
+                          />
+                          <rect
+                            x="0.773438"
+                            y="6.34485"
+                            width="19.7627"
+                            height="1.85049"
+                            rx="0.925246"
+                            fill="#1C1C1C"
+                          />
+                          <rect
+                            x="0.773438"
+                            y="11.8962"
+                            width="19.7627"
+                            height="1.85049"
+                            rx="0.925246"
+                            fill="#1C1C1C"
+                          />
+                        </svg>
+                      </span>
+                      List
+                    </button>
+                    <button
+                      type="button"
+                      class="btn"
+                      data-bs-toggle="tab"
+                      data-bs-target="#plp-tc-grid"
+                    >
+                      <span>
+                        <svg
+                          width="22"
+                          height="15"
+                          viewBox="0 0 22 15"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <rect
+                            x="0.546875"
+                            y="0.793335"
+                            width="9.70545"
+                            height="6.34455"
+                            rx="1"
+                            fill="#1C1C1C"
+                          />
+                          <rect
+                            x="11.4844"
+                            y="0.793335"
+                            width="9.70545"
+                            height="6.34455"
+                            rx="1"
+                            fill="#1C1C1C"
+                          />
+                          <rect
+                            x="0.546875"
+                            y="8.37158"
+                            width="9.70545"
+                            height="6.34455"
+                            rx="1"
+                            fill="#1C1C1C"
+                          />
+                          <rect
+                            x="11.4844"
+                            y="8.37158"
+                            width="9.70545"
+                            height="6.34455"
+                            rx="1"
+                            fill="#1C1C1C"
+                          />
+                        </svg>
+                      </span>
+                      Grid
+                    </button>
+                  </div>
+                </div>
+                <!-- plp-btns-end -->
+
+                <!-- plp-map -->
+                <div class="plp-map">
+                  <img src="assets/images/map.png" class="img-fluid" alt="" />
+                </div>
+                <!-- plp-map-end -->
+
+                <!-- plp-blk -->
+                <div class="plp-blk bg-primary text-center">
+                  <h5>
+                    Sign up to unlock feature to help you find your perfect
+                    property.
+                  </h5>
+                  <button class="btn btn-icon btn-white small mb-3">
+                    Get started now
+                    <span class="bg-dark">
+                      <img
+                        src="assets/images/icons/long-arrow-right.svg"
+                        alt=""
+                      />
+                    </span>
+                  </button>
+                  <p class="text-dark ex-small mb-0">
+                    <span
+                      ><img src="assets/images/icons/clock.svg" alt=""
+                    /></span>
+                    Less than 1 minute
+                  </p>
+                </div>
+                <!-- plp-blk-end -->
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- product-items-end -->
+
+      <!-- cta-start -->
+      <section class="section cta">
+        <div class="container">
+          <div class="row align-items-end">
+            <div class="col-lg-6">
+              <div class="cta-content">
+                <h2 class="fs-1 text-dark">
+                  Get your property seen by tenants searching for their perfect
+                  space today.
+                </h2>
+                <a href="" class="cta-link"
+                  >Start your property listing now
+                  <span
+                    ><img
+                      src="assets/images/icons/long-arrow-right.png"
+                      alt="" /></span
+                ></a>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="cta-text">
+                <p>
+                  Used by Nationally renowned agencies & councils every day.
+                </p>
+                <p>Trusted by thousands of tenants each week.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- cta-start-end -->
+    </main>
+    <!-- main-end -->
+
+    <!-- footer-start -->
+    <footer class="footer">
+      <div class="footer-main bg-dark">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="footer-text">
+                <h2 class="text-primary display-5 mb-0">Get in touch</h2>
+              </div>
+            </div>
+            <div class="col-lg-12">
+              <div class="row">
+                <div class="col-lg-3 col-xl-4">
+                  <div class="footer-info">
+                    <ul>
+                      <li>
+                        <a href="tel:0116 000 2589"
+                          ><strong>0116 000 2589</strong></a
+                        >
+                      </li>
+                      <li>
+                        <a
+                          class="text-decoration-underline"
+                          href="mailto:info@boxpod.com"
+                          >info@boxpod.com</a
+                        >
+                      </li>
+                    </ul>
+                    <div class="social">
+                      <a href=""
+                        ><img src="assets/images/icons/facebook.svg" alt=""
+                      /></a>
+                      <a href=""
+                        ><img src="assets/images/icons/twitter.svg" alt=""
+                      /></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-5 col-xl-4">
+                  <div class="footer-menu">
+                    <ul>
+                      <li><a href="">Tenants</a></li>
+                      <li><a href="">Properties</a></li>
+                      <li><a href="">Register</a></li>
+                      <li><a href="">Landlords</a></li>
+                      <li><a href="">Brokerage</a></li>
+                      <li><a href="">Pricing</a></li>
+                      <li><a href="">Agencies</a></li>
+                      <li><a href="">News</a></li>
+                      <li><a href="">Contact</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-xl-4">
+                  <div class="footer-newsletter ms-lg-auto">
+                    <h5 class="text-primary">Sign up to our newsletter</h5>
+                    <p class="ex-small text-white">
+                      Keep up with the latest news from Boxpod
+                    </p>
+                    <form action="">
+                      <div class="newsletter-input position-relative">
+                        <input type="text" placeholder="Email address" />
+                        <button type="submit" class="btn bg-transparent">
+                          <img
+                            src="assets/images/icons/long-arrow-right-primary.svg"
+                            alt=""
+                          />
+                        </button>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom py-3 py-md-2 bg-secondary">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6">
+              <p class="text-white ex-small mb-1 mb-md-0">
+                &copy; Boxpod 2022. All rights reserved.
+              </p>
+            </div>
+            <div class="col-md-6">
+              <div class="footer-bottom-menu">
+                <ul
+                  class="d-flex align-items-center justify-content-md-end gap-2"
+                >
+                  <li><a href="">Privacy Policy</a></li>
+                  <li><a href="">Terms & Conditions</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer-start-end -->
+
+    <!-- mobo-fixed-search -->
+    <div class="mobo-fixedSearch d-lg-none">
+      <!-- header-search -->
+      <div class="header-search">
+        <span class="icon"
+          ><img src="assets/images/icons/search-icon.svg" alt=""
+        /></span>
+        <input type="search" placeholder="Search locations" />
+        <button class="" type="button">
+          <img src="assets/images/icons/long-arrow-right.png" alt="" />
+        </button>
+      </div>
+      <!-- header-search-end -->
+    </div>
+    <!-- mobo-fixed-search-end -->
+
+    <!-- scripts -->
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/scripts.js"></script>
+  </body>
+</html>

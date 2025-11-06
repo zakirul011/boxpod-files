@@ -1,0 +1,52 @@
+.maptiler-geocoder {
+  border: 1px solid #666;
+  padding: 4px;
+}
+.maptiler-geocoder.working {
+  background: #fff linear-gradient(90deg, #ddd, #448aff, #ddd);
+  background-size: 180px 2px;
+  background-repeat: repeat-x;
+  animation: maptiler-geocoder-working-anim 0.9s linear infinite;
+}
+@keyframes maptiler-geocoder-working-anim {
+  0% {
+    background-position: 0 100%;
+  }
+  to {
+    background-position: 180px 100%;
+  }
+}
+.maptiler-geocoder-results {
+  background: #fff;
+  z-index: 88;
+  overflow: auto;
+  box-sizing: border-box;
+  border: 1px solid rgba(50, 50, 50, 0.6);
+  font-family: Open Sans, sans-serif;
+  font-size: 18px;
+  color: #000;
+  position: absolute;
+}
+.maptiler-geocoder-results > div {
+  padding: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  background-color: #fff;
+  overflow: hidden !important;
+  text-overflow: ellipsis;
+}
+.maptiler-geocoder-results > div.selected,
+.maptiler-geocoder-results > div:hover {
+  background: #eee;
+}
+.maptiler-geocoder-results .item-context {
+  font-size: 16px;
+  color: #000;
+  padding: 0.1em 0 0.1em 5px;
+}
+.maptiler-geocoder-results .item-type {
+  font-size: 0.7em;
+  color: #000;
+  display: block;
+  width: 100%;
+}
